@@ -1,35 +1,170 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-11-28T11:22:55.979601+00:00",
+  "generated_at": "2026-11-28T19:03:29.052896+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 14,
+    "items": [
+      {
+        "title": "Peter Schiff warns BTC and ETH investors to sell : Peter Schiff says Bitcoin and Ethereum are breaking down again , warns crypto investors have  lots of reasons to sell  as December risks mount",
+        "url": "https://economictimes.indiatimes.com/world/us/peter-schiff-says-bitcoin-and-ethereum-are-breaking-down-again-warns-crypto-investors-have-lots-of-reasons-to-sell-as-december-risks-mount/articleshow/136252117.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261128T183000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
+        "url": "https://hot96.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+        "source": "hot96.com",
+        "published": "20261128T183000Z",
+        "language": "English"
+      },
+      {
+        "title": "KuCoin Advances Australian Engagement at CryptoCon Sydney , Spotlighting Global Infrastructure and Local Accountability",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70251703-kucoin-advances-australian-engagement-at-cryptocon-sydney-spotlighting-global-infrastructure-and-local-accountability-008.htm",
+        "source": "finanznachrichten.de",
+        "published": "20261128T183000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
+        "url": "https://www.aol.com/articles/trump-backed-world-liberty-crypto-164535000.html",
+        "source": "aol.com",
+        "published": "20261128T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "New York Wins $1 . 37 Billion Judgment Against Founders of Massive Cryptocurrency Ponzi Scheme",
+        "url": "https://www.aol.com/articles/york-wins-1-37-billion-170653000.html",
+        "source": "aol.com",
+        "published": "20261128T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "  Mass - deleting  evidence ? Trump crypto dream turns nightmare as ex - backer cries  fraud  ",
+        "url": "https://www.rawstory.com/trump-crypto-2678557319/",
+        "source": "rawstory.com",
+        "published": "20261128T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
+        "url": "https://ksevradio.com/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+        "source": "ksevradio.com",
+        "published": "20261128T174500Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
+        "url": "https://mymixfm.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+        "source": "mymixfm.com",
+        "published": "20261128T174500Z",
+        "language": "English"
+      },
+      {
+        "title": "Pig Butchering Crypto Scam : $674K Seized in Upstate NY Case",
+        "url": "https://981thehawk.com/pig-butchering-crypto-scam-upstate-ny/",
+        "source": "981thehawk.com",
+        "published": "20261128T174500Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
+        "url": "https://whbl.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+        "source": "whbl.com",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "Digitalwährungen im Fokus : So bewegen sich Bitcoin & Co . am Samstagnachmittag",
+        "url": "https://www.finanzen.ch/nachrichten/devisen/digitalwahrungen-im-fokus-so-bewegen-sich-bitcoin-&-co-am-samstagnachmittag-1036806817",
+        "source": "finanzen.ch",
+        "published": "20261128T173000Z",
+        "language": "German"
+      },
+      {
+        "title": "Crypto News Today : Bitcoin Price Risks a $55K Breakdown , Ethereum Faces RSI Extremes , and XRP Defends $0 . 93 Support",
+        "url": "https://bravenewcoin.com/insights/crypto-news-today-bitcoin-price-risks-a-55k-breakdown-ethereum-faces-rsi-extremes-and-xrp-defends-0-93-support",
+        "source": "bravenewcoin.com",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "Guyanese gold smuggled to Venezuela as tether payments bypass banking system – intl report",
+        "url": "https://kaieteurnewsonline.com/2026/11/28/guyanese-gold-smuggled-to-venezuela-as-tether-payments-bypass-banking-system-intl-report/",
+        "source": "kaieteurnewsonline.com",
+        "published": "20261128T164500Z",
+        "language": "English"
+      },
+      {
+        "title": "The Tech Market Correction Is Over , According to Morgan Stanley . Here Are 2 Crypto Stocks to Watch in 2027 . ",
+        "url": "https://www.fool.com/investing/2026/11/28/the-tech-market-correction-is-over-according-to-mo/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261128T161500Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [],
+    "large_transfers": [
+      {
+        "txid": "674420b6d13a973f93503710691fc4cfa74aa1e788a5e42a6afbb55281a07292",
+        "block_time": 1795891471,
+        "approx_btc_value": 149.5299,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/674420b6d13a973f93503710691fc4cfa74aa1e788a5e42a6afbb55281a07292"
+      },
+      {
+        "txid": "14d48af22f2ac8f6b545672f0facd80aa19974cea84f52db31f6fad999051b63",
+        "block_time": 1795891427,
+        "approx_btc_value": 102.3296,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/14d48af22f2ac8f6b545672f0facd80aa19974cea84f52db31f6fad999051b63"
+      },
+      {
+        "txid": "0cf088efd19020840eba328ea88c6941e67c45a850bd2e2698d04eeb2bdeadb6",
+        "block_time": 1795891427,
+        "approx_btc_value": 101.7291,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/0cf088efd19020840eba328ea88c6941e67c45a850bd2e2698d04eeb2bdeadb6"
+      },
+      {
+        "txid": "91cce38aa6ef8916f9487e774d5249d3ea0226207c6c9de89c37ac08d7aa922d",
+        "block_time": 1795891427,
+        "approx_btc_value": 100.8952,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/91cce38aa6ef8916f9487e774d5249d3ea0226207c6c9de89c37ac08d7aa922d"
+      }
+    ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3241849.95000001354",
-    "open_interest_unit": "32418.4995000001354",
-    "open_interest_value_usdt": "1918850985.405008014326",
-    "latest_funding_rate": "0.0000654634724594",
-    "funding_time": "1795881600000",
+    "open_interest_contracts": "3230900.39000001261",
+    "open_interest_unit": "32309.0039000001261",
+    "open_interest_value_usdt": "1920951212.27684749735116",
+    "latest_funding_rate": "0.0000509274166378",
+    "funding_time": "1795910400000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "110234.5682",
-    "base_volume_24h": "11023456.82",
-    "last_price": "59200",
+    "quote_volume_24h": "51885.2197",
+    "base_volume_24h": "5188521.97",
+    "last_price": "59460.8",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-11-28T11:23:10.947211+00:00",
+    "retrieved_at": "2026-11-28T19:04:11.034021+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
