@@ -1,13 +1,34 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-06T02:03:53.462622+00:00",
+  "generated_at": "2026-12-06T10:42:30.383496+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
     "status": "connected",
     "window_hours": 48,
-    "count": 21,
+    "count": 17,
     "items": [
+      {
+        "title": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
+        "url": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/",
+        "source": "newsbtc.com",
+        "published": "20261206T073000Z",
+        "language": "English"
+      },
+      {
+        "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
+        "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
+        "source": "ibtimes.com.au",
+        "published": "20261206T041500Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered . Could These Bitcoin Treasury Companies Be Next ? ",
+        "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/",
+        "source": "247wallst.com",
+        "published": "20261206T041500Z",
+        "language": "English"
+      },
       {
         "title": "  Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
         "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
@@ -105,55 +126,6 @@
         "source": "aol.com",
         "published": "20261204T110000Z",
         "language": "English"
-      },
-      {
-        "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
-        "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
-        "source": "arabtimesonline.com",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
-        "url": "https://www.peeblesshirenews.com/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
-        "source": "peeblesshirenews.com",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
-        "url": "https://www.dunmowbroadcast.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
-        "source": "dunmowbroadcast.co.uk",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Rises $497 in One Hour as Short Liquidations Reach $6 . 66 Million",
-        "url": "https://econotimes.com/Bitcoin-Rises-497-in-One-Hour-as-Short-Liquidations-Reach-6-66-Million-1783297",
-        "source": "econotimes.com",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
-        "url": "https://www.leaderlive.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
-        "source": "leaderlive.co.uk",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "1 Top Cryptocurrency to Buy Before January 2027",
-        "url": "https://www.aol.com/articles/1-top-cryptocurrency-buy-january-102002000.html",
-        "source": "aol.com",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
-        "url": "https://www.ealingtimes.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
-        "source": "ealingtimes.co.uk",
-        "published": "20261204T110000Z",
-        "language": "English"
       }
     ],
     "filter": "Crypto-related headline keyword filter"
@@ -164,12 +136,20 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "fcb5825b67b4f26b0cb845de98342d67d19c7eb391740975f4fe878ac764d688",
-        "block_time": 1796519056,
-        "approx_btc_value": 120.8934,
+        "txid": "4bba0cc04fb47011f9675b012e3b8c16af22de5aaff10553049af185bd0bce57",
+        "block_time": 1796553333,
+        "approx_btc_value": 171.0868,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/fcb5825b67b4f26b0cb845de98342d67d19c7eb391740975f4fe878ac764d688"
+        "explorer": "https://mempool.space/tx/4bba0cc04fb47011f9675b012e3b8c16af22de5aaff10553049af185bd0bce57"
+      },
+      {
+        "txid": "e0491b11dad267961bc66daa4c6366072e8b4d2c245837d552afa15edc0b0bda",
+        "block_time": 1796553067,
+        "approx_btc_value": 104.0,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/e0491b11dad267961bc66daa4c6366072e8b4d2c245837d552afa15edc0b0bda"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -178,18 +158,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3101978.72000000838",
-    "open_interest_unit": "31019.7872000000838",
-    "open_interest_value_usdt": "1356886143.57472366562988",
-    "latest_funding_rate": "0.0000276587894278",
-    "funding_time": "1796544000000",
+    "open_interest_contracts": "3280947.64000000931",
+    "open_interest_unit": "32809.4764000000931",
+    "open_interest_value_usdt": "1467859883.71196416519159",
+    "latest_funding_rate": "-0.0000502666402034",
+    "funding_time": "1796572800000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "380398.8301",
-    "base_volume_24h": "38039883.01",
-    "last_price": "43796.7",
+    "quote_volume_24h": "307420.0177",
+    "base_volume_24h": "30742001.77",
+    "last_price": "44762.5",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-06T02:04:23.412213+00:00",
+    "retrieved_at": "2026-12-06T10:42:49.781686+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
