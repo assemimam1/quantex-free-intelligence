@@ -1,134 +1,11 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-06T10:42:30.383496+00:00",
+  "generated_at": "2026-12-06T19:02:33.600446+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "connected",
-    "window_hours": 48,
-    "count": 17,
-    "items": [
-      {
-        "title": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
-        "url": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/",
-        "source": "newsbtc.com",
-        "published": "20261206T073000Z",
-        "language": "English"
-      },
-      {
-        "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
-        "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
-        "source": "ibtimes.com.au",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered . Could These Bitcoin Treasury Companies Be Next ? ",
-        "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/",
-        "source": "247wallst.com",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "  Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
-        "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-        "source": "aol.com",
-        "published": "20261205T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin w ciągu miesiąca potaniał o blisko połowę . ",
-        "url": "https://www.parkiet.com/kryptowaluty/art45593341-wyprzedaz-bitcoina-trwa-w-ciagu-miesiaca-kurs-spadl-o-blisko-polowe",
-        "source": "parkiet.com",
-        "published": "20261205T213000Z",
-        "language": "Polish"
-      },
-      {
-        "title": "Kryptovaluutta Bitcoinin arvo romahti tekoälyyn liittyvien salaushuolien vuoksi",
-        "url": "https://www.kymensanomat.fi/uutissuomalainen/10018590",
-        "source": "kymensanomat.fi",
-        "published": "20261205T213000Z",
-        "language": "Finnish"
-      },
-      {
-        "title": "Kryptovaluutta Bitcoinin arvo romahti tekoälyyn liittyvien salaushuolien vuoksi",
-        "url": "https://www.hameensanomat.fi/uutissuomalainen/10018590",
-        "source": "hameensanomat.fi",
-        "published": "20261205T213000Z",
-        "language": "Finnish"
-      },
-      {
-        "title": "Bitcoin 41 Bin Dolar Seviyesine Geriledi",
-        "url": "https://www.haberaktuel.com/bitcoin-41-bin-dolar-seviyesine-geriledi-3540112",
-        "source": "haberaktuel.com",
-        "published": "20261205T211500Z",
-        "language": "Turkish"
-      },
-      {
-        "title": "Mark Cuban Admits  I Was Wrong . It Never Happened  About One Potential Crypto Application , As Bitcoin Falls To Its Lowest Level Since 2024",
-        "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/",
-        "source": "247wallst.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin fällt auf 42 . 000 Dollar : Knackt die KI den Bitcoin - Code ? ",
-        "url": "https://www.diepresse.com/41523382/bitcoin-faellt-auf-42000-dollar-knackt-die-ki-den-bitcoin-code",
-        "source": "diepresse.com",
-        "published": "20261205T123000Z",
-        "language": "German"
-      },
-      {
-        "title": "Man charged in crypto theft in Coinbase fraud",
-        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-        "source": "cointelegraph.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin : Kurs fällt um 4 , 3 Prozent auf 51  132 Dollar",
-        "url": "https://www.bernerzeitung.ch/bitcoin-kurs-faellt-um-4-3-prozent-auf-51132-dollar-405417172833",
-        "source": "bernerzeitung.ch",
-        "published": "20261204T110000Z",
-        "language": "German"
-      },
-      {
-        "title": "Bitcoin - Crash nach KI - Warnung der Tech - Riesen : Ist digitales Geld noch sicher ? ",
-        "url": "https://www.braunschweiger-zeitung.de/politik/article413844922/bitcoin-kurs-crash-krypto-verschluesselung-warnung.html",
-        "source": "braunschweiger-zeitung.de",
-        "published": "20261204T110000Z",
-        "language": "German"
-      },
-      {
-        "title": "Gold retreats over 2 % as tech sell - off erases crypto - driven haven gains",
-        "url": "https://aa.com.tr/en/economy/gold-retreats-over-2-as-tech-sell-off-erases-crypto-driven-haven-gains/4147367",
-        "source": "aa.com.tr",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Le Bitcoin seffondre de 13 % en 5 jours : la sécurité des cryptomonnaies ébranlée par certains vols de données",
-        "url": "https://www.rtl.fr/actu/economie-consommation/le-bitcoin-s-effondre-de-13-en-5-jours-la-securite-des-cryptomonnaies-ebranlee-par-certains-vols-de-donnees-7900703678",
-        "source": "rtl.fr",
-        "published": "20261204T110000Z",
-        "language": "French"
-      },
-      {
-        "title": "Bitcoin Holds Above $51 , 000 as Crypto - Linked Stocks Decline",
-        "url": "https://econotimes.com/Bitcoin-Holds-Above-51-000-as-Crypto-Linked-Stocks-Decline-1783294",
-        "source": "econotimes.com",
-        "published": "20261204T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "  Code red : Coinbase CEO sounds the alarm as bitcoin collapse deepens",
-        "url": "https://www.aol.com/articles/code-red-coinbase-ceo-sounds-100824000.html",
-        "source": "aol.com",
-        "published": "20261204T110000Z",
-        "language": "English"
-      }
-    ],
-    "filter": "Crypto-related headline keyword filter"
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -136,20 +13,36 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "4bba0cc04fb47011f9675b012e3b8c16af22de5aaff10553049af185bd0bce57",
-        "block_time": 1796553333,
-        "approx_btc_value": 171.0868,
+        "txid": "0acc49e9a48447d858494882ab3ba06c4e70f3a0ba95386c7eab2fa8a768975b",
+        "block_time": 1796582523,
+        "approx_btc_value": 159.1963,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/4bba0cc04fb47011f9675b012e3b8c16af22de5aaff10553049af185bd0bce57"
+        "explorer": "https://mempool.space/tx/0acc49e9a48447d858494882ab3ba06c4e70f3a0ba95386c7eab2fa8a768975b"
       },
       {
-        "txid": "e0491b11dad267961bc66daa4c6366072e8b4d2c245837d552afa15edc0b0bda",
-        "block_time": 1796553067,
-        "approx_btc_value": 104.0,
+        "txid": "4dfa5e8ec0a4b9d2adafc40400dec9ca820118c68e2a7e41414a7f17e4591232",
+        "block_time": 1796582235,
+        "approx_btc_value": 159.2237,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/e0491b11dad267961bc66daa4c6366072e8b4d2c245837d552afa15edc0b0bda"
+        "explorer": "https://mempool.space/tx/4dfa5e8ec0a4b9d2adafc40400dec9ca820118c68e2a7e41414a7f17e4591232"
+      },
+      {
+        "txid": "5ddcebe89f895ec690bcb5272f40c6ed1cae3bde3f1959fdaf5d534d19750a22",
+        "block_time": 1796582235,
+        "approx_btc_value": 159.2135,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/5ddcebe89f895ec690bcb5272f40c6ed1cae3bde3f1959fdaf5d534d19750a22"
+      },
+      {
+        "txid": "c60abf885960280b31250a6c29bc9e125ed88a66f663f00d658736866cbc8aaa",
+        "block_time": 1796582235,
+        "approx_btc_value": 159.203,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/c60abf885960280b31250a6c29bc9e125ed88a66f663f00d658736866cbc8aaa"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -158,18 +51,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3280947.64000000931",
-    "open_interest_unit": "32809.4764000000931",
-    "open_interest_value_usdt": "1467859883.71196416519159",
-    "latest_funding_rate": "-0.0000502666402034",
-    "funding_time": "1796572800000",
+    "open_interest_contracts": "3078121.54000000749",
+    "open_interest_unit": "30781.2154000000749",
+    "open_interest_value_usdt": "1420734699.88086345707691",
+    "latest_funding_rate": "-0.0000372113319580",
+    "funding_time": "1796601600000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "307420.0177",
-    "base_volume_24h": "30742001.77",
-    "last_price": "44762.5",
+    "quote_volume_24h": "210138.2681",
+    "base_volume_24h": "21013826.81",
+    "last_price": "46172.3",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-06T10:42:49.781686+00:00",
+    "retrieved_at": "2026-12-06T19:02:55.099543+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
