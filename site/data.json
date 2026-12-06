@@ -1,35 +1,195 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-05T20:48:07.840260+00:00",
+  "generated_at": "2026-12-06T02:03:53.462622+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 21,
+    "items": [
+      {
+        "title": "  Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
+        "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
+        "source": "aol.com",
+        "published": "20261205T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin w ciągu miesiąca potaniał o blisko połowę . ",
+        "url": "https://www.parkiet.com/kryptowaluty/art45593341-wyprzedaz-bitcoina-trwa-w-ciagu-miesiaca-kurs-spadl-o-blisko-polowe",
+        "source": "parkiet.com",
+        "published": "20261205T213000Z",
+        "language": "Polish"
+      },
+      {
+        "title": "Kryptovaluutta Bitcoinin arvo romahti tekoälyyn liittyvien salaushuolien vuoksi",
+        "url": "https://www.kymensanomat.fi/uutissuomalainen/10018590",
+        "source": "kymensanomat.fi",
+        "published": "20261205T213000Z",
+        "language": "Finnish"
+      },
+      {
+        "title": "Kryptovaluutta Bitcoinin arvo romahti tekoälyyn liittyvien salaushuolien vuoksi",
+        "url": "https://www.hameensanomat.fi/uutissuomalainen/10018590",
+        "source": "hameensanomat.fi",
+        "published": "20261205T213000Z",
+        "language": "Finnish"
+      },
+      {
+        "title": "Bitcoin 41 Bin Dolar Seviyesine Geriledi",
+        "url": "https://www.haberaktuel.com/bitcoin-41-bin-dolar-seviyesine-geriledi-3540112",
+        "source": "haberaktuel.com",
+        "published": "20261205T211500Z",
+        "language": "Turkish"
+      },
+      {
+        "title": "Mark Cuban Admits  I Was Wrong . It Never Happened  About One Potential Crypto Application , As Bitcoin Falls To Its Lowest Level Since 2024",
+        "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/",
+        "source": "247wallst.com",
+        "published": "20261205T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin fällt auf 42 . 000 Dollar : Knackt die KI den Bitcoin - Code ? ",
+        "url": "https://www.diepresse.com/41523382/bitcoin-faellt-auf-42000-dollar-knackt-die-ki-den-bitcoin-code",
+        "source": "diepresse.com",
+        "published": "20261205T123000Z",
+        "language": "German"
+      },
+      {
+        "title": "Man charged in crypto theft in Coinbase fraud",
+        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+        "source": "cointelegraph.com",
+        "published": "20261205T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin : Kurs fällt um 4 , 3 Prozent auf 51  132 Dollar",
+        "url": "https://www.bernerzeitung.ch/bitcoin-kurs-faellt-um-4-3-prozent-auf-51132-dollar-405417172833",
+        "source": "bernerzeitung.ch",
+        "published": "20261204T110000Z",
+        "language": "German"
+      },
+      {
+        "title": "Bitcoin - Crash nach KI - Warnung der Tech - Riesen : Ist digitales Geld noch sicher ? ",
+        "url": "https://www.braunschweiger-zeitung.de/politik/article413844922/bitcoin-kurs-crash-krypto-verschluesselung-warnung.html",
+        "source": "braunschweiger-zeitung.de",
+        "published": "20261204T110000Z",
+        "language": "German"
+      },
+      {
+        "title": "Gold retreats over 2 % as tech sell - off erases crypto - driven haven gains",
+        "url": "https://aa.com.tr/en/economy/gold-retreats-over-2-as-tech-sell-off-erases-crypto-driven-haven-gains/4147367",
+        "source": "aa.com.tr",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Le Bitcoin seffondre de 13 % en 5 jours : la sécurité des cryptomonnaies ébranlée par certains vols de données",
+        "url": "https://www.rtl.fr/actu/economie-consommation/le-bitcoin-s-effondre-de-13-en-5-jours-la-securite-des-cryptomonnaies-ebranlee-par-certains-vols-de-donnees-7900703678",
+        "source": "rtl.fr",
+        "published": "20261204T110000Z",
+        "language": "French"
+      },
+      {
+        "title": "Bitcoin Holds Above $51 , 000 as Crypto - Linked Stocks Decline",
+        "url": "https://econotimes.com/Bitcoin-Holds-Above-51-000-as-Crypto-Linked-Stocks-Decline-1783294",
+        "source": "econotimes.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "  Code red : Coinbase CEO sounds the alarm as bitcoin collapse deepens",
+        "url": "https://www.aol.com/articles/code-red-coinbase-ceo-sounds-100824000.html",
+        "source": "aol.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
+        "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
+        "source": "arabtimesonline.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
+        "url": "https://www.peeblesshirenews.com/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
+        "source": "peeblesshirenews.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
+        "url": "https://www.dunmowbroadcast.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
+        "source": "dunmowbroadcast.co.uk",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Rises $497 in One Hour as Short Liquidations Reach $6 . 66 Million",
+        "url": "https://econotimes.com/Bitcoin-Rises-497-in-One-Hour-as-Short-Liquidations-Reach-6-66-Million-1783297",
+        "source": "econotimes.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
+        "url": "https://www.leaderlive.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
+        "source": "leaderlive.co.uk",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "1 Top Cryptocurrency to Buy Before January 2027",
+        "url": "https://www.aol.com/articles/1-top-cryptocurrency-buy-january-102002000.html",
+        "source": "aol.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin plunges to two - year - low as investors rattled by AI warnings",
+        "url": "https://www.ealingtimes.co.uk/news/national/26788186.bitcoin-plunges-two-year-low-investors-rattled-ai-warnings/",
+        "source": "ealingtimes.co.uk",
+        "published": "20261204T110000Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [],
+    "large_transfers": [
+      {
+        "txid": "fcb5825b67b4f26b0cb845de98342d67d19c7eb391740975f4fe878ac764d688",
+        "block_time": 1796519056,
+        "approx_btc_value": 120.8934,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/fcb5825b67b4f26b0cb845de98342d67d19c7eb391740975f4fe878ac764d688"
+      }
+    ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3165031.58000000704",
-    "open_interest_unit": "31650.3158000000704",
-    "open_interest_value_usdt": "1367711426.72856304220928",
-    "latest_funding_rate": "0.0000306412716356",
-    "funding_time": "1796515200000",
+    "open_interest_contracts": "3101978.72000000838",
+    "open_interest_unit": "31019.7872000000838",
+    "open_interest_value_usdt": "1356886143.57472366562988",
+    "latest_funding_rate": "0.0000276587894278",
+    "funding_time": "1796544000000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "541332.5992",
-    "base_volume_24h": "54133259.92",
-    "last_price": "43154",
+    "quote_volume_24h": "380398.8301",
+    "base_volume_24h": "38039883.01",
+    "last_price": "43796.7",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-05T20:48:20.499002+00:00",
+    "retrieved_at": "2026-12-06T02:04:23.412213+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
