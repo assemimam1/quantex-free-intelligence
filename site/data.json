@@ -1,6 +1,6 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-08T10:18:59.495617+00:00",
+  "generated_at": "2026-12-08T22:00:12.171220+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
@@ -13,44 +13,44 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "074ea20600736512430f2da4ff95f058132bb9639be45b24823cb9f0eaf49905",
-        "block_time": 1796725003,
-        "approx_btc_value": 104.2652,
+        "txid": "55d78a15891b84b538a9d08757537dba080c93c5e64c634cf2538a9dbfde7069",
+        "block_time": 1796766270,
+        "approx_btc_value": 1799.9999,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/074ea20600736512430f2da4ff95f058132bb9639be45b24823cb9f0eaf49905"
+        "explorer": "https://mempool.space/tx/55d78a15891b84b538a9d08757537dba080c93c5e64c634cf2538a9dbfde7069"
       },
       {
-        "txid": "dc42b4fb2e5ebe341073f76fcb85393f777f4e3dd46dec357870358a3706266e",
-        "block_time": 1796725003,
-        "approx_btc_value": 104.2513,
+        "txid": "a8a105524d2b6c1004fecc73cfb041a5371e9d89eeb1aa6db4cd8bc06d28f4ca",
+        "block_time": 1796766270,
+        "approx_btc_value": 1799.9999,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/dc42b4fb2e5ebe341073f76fcb85393f777f4e3dd46dec357870358a3706266e"
+        "explorer": "https://mempool.space/tx/a8a105524d2b6c1004fecc73cfb041a5371e9d89eeb1aa6db4cd8bc06d28f4ca"
       },
       {
-        "txid": "1dc190ef791b56903c65099a28c97a775ca536fb27a2a9d28e2c6138b12fccfd",
-        "block_time": 1796724772,
-        "approx_btc_value": 221.9847,
+        "txid": "53f0d5f216d90d43c086872665f3d0780f27e610c2cd78b9eaee80fc3e14c392",
+        "block_time": 1796765301,
+        "approx_btc_value": 1800.0,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/1dc190ef791b56903c65099a28c97a775ca536fb27a2a9d28e2c6138b12fccfd"
+        "explorer": "https://mempool.space/tx/53f0d5f216d90d43c086872665f3d0780f27e610c2cd78b9eaee80fc3e14c392"
       },
       {
-        "txid": "2f873a42387af85894e9c1a62db0e194341996ced887b0089f38fa58e40339e2",
-        "block_time": 1796724772,
-        "approx_btc_value": 104.2813,
+        "txid": "615b5ce69e9a729ac38e5292d2953be35ba5855478f57839dc46af778a3fb9aa",
+        "block_time": 1796765301,
+        "approx_btc_value": 1800.0,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/2f873a42387af85894e9c1a62db0e194341996ced887b0089f38fa58e40339e2"
+        "explorer": "https://mempool.space/tx/615b5ce69e9a729ac38e5292d2953be35ba5855478f57839dc46af778a3fb9aa"
       },
       {
-        "txid": "d2099f8a03456f5a3cd453364b7d870335cc84c8ce7ca8ca3d99765ed3daffaf",
-        "block_time": 1796724772,
-        "approx_btc_value": 104.2662,
+        "txid": "20baac5e80278dd9c0f2f10c4c82cb961933fce29886e4b408b6c2f70a36b9ea",
+        "block_time": 1796765301,
+        "approx_btc_value": 266.3679,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/d2099f8a03456f5a3cd453364b7d870335cc84c8ce7ca8ca3d99765ed3daffaf"
+        "explorer": "https://mempool.space/tx/20baac5e80278dd9c0f2f10c4c82cb961933fce29886e4b408b6c2f70a36b9ea"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -59,18 +59,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3364465.80000001125",
-    "open_interest_unit": "33644.6580000001125",
-    "open_interest_value_usdt": "1600573950.56820535195125",
-    "latest_funding_rate": "0.0000120816816138",
-    "funding_time": "1796745600000",
+    "open_interest_contracts": "3075290.90000000813",
+    "open_interest_unit": "30752.9090000000813",
+    "open_interest_value_usdt": "1458745786.66960385641672",
+    "latest_funding_rate": "-0.0000066294967600",
+    "funding_time": "1796774400000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "193826.3309",
-    "base_volume_24h": "19382633.09",
-    "last_price": "47565.7",
+    "quote_volume_24h": "155318.3585",
+    "base_volume_24h": "15531835.85",
+    "last_price": "47434.4",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-08T10:19:13.811458+00:00",
+    "retrieved_at": "2026-12-08T22:00:31.539769+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
