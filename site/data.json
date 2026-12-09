@@ -1,11 +1,113 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-09T06:57:17.914996+00:00",
+  "generated_at": "2026-12-09T22:13:24.076958+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 14,
+    "items": [
+      {
+        "title": "Donald Trump Jr .  Awesome  Prediction for Truth Social Backfires as Bitcoin Prices Slump",
+        "url": "https://www.thedailybeast.com/donald-trump-jrs-awesome-prediction-for-truth-social-backfires-as-bitcoin-prices-slump",
+        "source": "thedailybeast.com",
+        "published": "20261209T151500Z",
+        "language": "English"
+      },
+      {
+        "title": "IShares Bitcoin Trust Shs Benef Int ETF | ISIN : US46438F1012 | WKN : A3ERHE | Symbol : IBIT",
+        "url": "https://www.wallstreet-online.de/etf/a3erhe-ishares-bitcoin-trust-shs-benef-int",
+        "source": "wallstreet-online.de",
+        "published": "20261209T063000Z",
+        "language": "German"
+      },
+      {
+        "title": "Recent Bitcoin Buyers Accounted for Most Selling in Market Decline",
+        "url": "https://econotimes.com/Recent-Bitcoin-Buyers-Accounted-for-Most-Selling-in-Market-Decline-1784816",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump Media $2 . 5 billion Bitcoin bet unravels as crypto crash erases billions in market value",
+        "url": "https://www.moneycontrol.com/news/business/markets/trump-media-s-2-5-billion-bitcoin-bet-unravels-as-crypto-crash-erases-billions-in-market-value-14099521.html",
+        "source": "moneycontrol.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin - Absturz auf 40 . 000 US - Dollar – Ist das Schlimmste überstanden ? ",
+        "url": "https://www.kreiszeitung.de/wirtschaft/bitcoin-absturz-auf-40-000-us-dollar-ist-das-schlimmste-ueberstanden-zr-94629906.html",
+        "source": "kreiszeitung.de",
+        "published": "20261209T063000Z",
+        "language": "German"
+      },
+      {
+        "title": "Bitcoinde Fed öncesi kritik bekleyiş : GameStop tüm varlıklarını sattı - Galeri",
+        "url": "https://www.sabah.com.tr/trend/galeri/ekonomi/bitcoinde-fed-oncesi-kritik-bekleyis-gamestop-tum-varliklarini-satti",
+        "source": "sabah.com.tr",
+        "published": "20261209T063000Z",
+        "language": "Turkish"
+      },
+      {
+        "title": "Ether Spot ETFs Log $10 . 4 Million Net Outflow on 17th Consecutive Day",
+        "url": "https://econotimes.com/Ether-Spot-ETFs-Log-10-4-Million-Net-Outflow-on-17th-Consecutive-Day-1784806",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin price exceeds $47 , 000 again",
+        "url": "https://en.apa.az/cryptocurrency/bitcoin-price-exceeds-47000-again-541027",
+        "source": "en.apa.az",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin - Absturz auf 40 . 000 US - Dollar – Ist das Schlimmste überstanden ? ",
+        "url": "https://www.hna.de/wirtschaft/bitcoin-absturz-auf-40-000-us-dollar-ist-das-schlimmste-ueberstanden-zr-94629906.html",
+        "source": "hna.de",
+        "published": "20261209T063000Z",
+        "language": "German"
+      },
+      {
+        "title": "Ethereum Foundation Advocates Open Scrutiny of Cryptography Work",
+        "url": "https://econotimes.com/Ethereum-Foundation-Advocates-Open-Scrutiny-of-Cryptography-Work-1784812",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "El Salvador Pays $42 , 888 for Bitcoin in Lowest Publicly Recorded Purchase",
+        "url": "https://econotimes.com/El-Salvador-Pays-42-888-for-Bitcoin-in-Lowest-Publicly-Recorded-Purchase-1784817",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Untouched for Nearly 17 Years Started Moving Hours After an NSA Quantum Warning : At Least 2 , 900 Coins Worth $150 Million . Michael Saylor Says No Practical Attack Has Been Publicly Demonstrated",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/bitcoin-untouched-for-nearly-17-years-started-moving-hours-after-an-nsa-quantum-warning-at-least-2900-coins-worth-150-million-michael-saylor-says-no-practical-attack-has-been-publicly-demonstrated/",
+        "source": "247wallst.com",
+        "published": "20261208T171500Z",
+        "language": "English"
+      },
+      {
+        "title": "US SEC proposes changes to broker - dealer rules for crypto assets",
+        "url": "https://www.933thedrive.com/2026/12/08/us-sec-proposes-changes-to-broker-dealer-rules-for-crypto-assets/",
+        "source": "933thedrive.com",
+        "published": "20261208T171500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Technicals : Bitcoin remains between support near $40K and resistance under $50K",
+        "url": "https://investinglive.com/cryptocurrency/bitcoin-technicals-bitcoin-remains-between-support-near-40k-and-resistance-under-50k/",
+        "source": "investinglive.com",
+        "published": "20261208T171500Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -13,12 +115,36 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "c7a3057f8b022fdf32c5cea05d4ea886a5026339b1226c5f904d7a98bfbf756d",
-        "block_time": 1796798584,
-        "approx_btc_value": 1100.0,
+        "txid": "d9d1c06534cc49b5af1502f4fb848790defdce1de910c72551c072b34dc12cfd",
+        "block_time": 1796854124,
+        "approx_btc_value": 500.9994,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/c7a3057f8b022fdf32c5cea05d4ea886a5026339b1226c5f904d7a98bfbf756d"
+        "explorer": "https://mempool.space/tx/d9d1c06534cc49b5af1502f4fb848790defdce1de910c72551c072b34dc12cfd"
+      },
+      {
+        "txid": "0dd1695969cf92990c452d5ea825f25bc1dd5e84b7b7f6202a64883cdb5a1a5a",
+        "block_time": 1796853119,
+        "approx_btc_value": 146.8105,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/0dd1695969cf92990c452d5ea825f25bc1dd5e84b7b7f6202a64883cdb5a1a5a"
+      },
+      {
+        "txid": "b1e50af3fcdfe11215f750d7bfeaa7c556cb442145d2e29504a977bb0f035f52",
+        "block_time": 1796853119,
+        "approx_btc_value": 500.9997,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/b1e50af3fcdfe11215f750d7bfeaa7c556cb442145d2e29504a977bb0f035f52"
+      },
+      {
+        "txid": "2f834f077c97fa2d161790a7562e364db055c15112bed092c8d02db6612a20b9",
+        "block_time": 1796853119,
+        "approx_btc_value": 4249.998,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/2f834f077c97fa2d161790a7562e364db055c15112bed092c8d02db6612a20b9"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -27,18 +153,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3110941.38000000874",
-    "open_interest_unit": "31109.4138000000874",
-    "open_interest_value_usdt": "1481358733.50426416178698",
-    "latest_funding_rate": "0.0000177550403123",
-    "funding_time": "1796803200000",
+    "open_interest_contracts": "3207284.77000001108",
+    "open_interest_unit": "32072.8477000001108",
+    "open_interest_value_usdt": "1607609796.26049555370596",
+    "latest_funding_rate": "-0.0000342346217424",
+    "funding_time": "1796860800000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "139894.9743",
-    "base_volume_24h": "13989497.43",
-    "last_price": "47617.6",
+    "quote_volume_24h": "235063.1182",
+    "base_volume_24h": "23506311.82",
+    "last_price": "50126.2",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-09T06:57:32.006612+00:00",
+    "retrieved_at": "2026-12-09T22:13:45.013282+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
