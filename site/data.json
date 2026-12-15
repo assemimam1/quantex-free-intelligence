@@ -1,53 +1,52 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-14T08:07:18.118024+00:00",
+  "generated_at": "2026-12-15T05:29:00.067393+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "connected",
-    "window_hours": 48,
-    "count": 2,
-    "items": [
-      {
-        "title": "Bitcoin Quantum Dilemma : Who Protects The Right To Own ? - OpEd",
-        "url": "https://www.eurasiareview.com/13122026-bitcoins-quantum-dilemma-who-protects-the-right-to-own-oped/",
-        "source": "eurasiareview.com",
-        "published": "20261213T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Bear Market Could Bottom Between $18 , 930 and $31 , 550 if History Repeats",
-        "url": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261213T030000Z",
-        "language": "English"
-      }
-    ],
-    "filter": "Crypto-related headline keyword filter"
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [],
+    "large_transfers": [
+      {
+        "txid": "225dbdfa89eee0f33da40ef30ba6e6cbc2e2bd4868ca6ac6ea13147f2d7613f6",
+        "block_time": 1797312816,
+        "approx_btc_value": 1000.0038,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/225dbdfa89eee0f33da40ef30ba6e6cbc2e2bd4868ca6ac6ea13147f2d7613f6"
+      },
+      {
+        "txid": "f6c42f6543b101265a06307de99aa02c4e9936f49649875aa4253970974fbe35",
+        "block_time": 1797310756,
+        "approx_btc_value": 1000.0022,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/f6c42f6543b101265a06307de99aa02c4e9936f49649875aa4253970974fbe35"
+      }
+    ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3244903.71000001166",
-    "open_interest_unit": "32449.0371000001166",
-    "open_interest_value_usdt": "1535170435.00842551636932",
-    "latest_funding_rate": "-0.0000018492296478",
-    "funding_time": "1797264000000",
+    "open_interest_contracts": "3114170.81000000933",
+    "open_interest_unit": "31141.7081000000933",
+    "open_interest_value_usdt": "1387792851.42678415780254",
+    "latest_funding_rate": "0.0000663228960937",
+    "funding_time": "1797321600000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "99626.6076",
-    "base_volume_24h": "9962660.76",
-    "last_price": "47307.5",
+    "quote_volume_24h": "153801.3271",
+    "base_volume_24h": "15380132.71",
+    "last_price": "44563.3",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-14T08:07:33.482524+00:00",
+    "retrieved_at": "2026-12-15T05:29:13.186095+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
