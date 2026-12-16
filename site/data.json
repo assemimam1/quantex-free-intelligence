@@ -1,52 +1,102 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-15T05:29:00.067393+00:00",
+  "generated_at": "2026-12-16T01:28:42.691740+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 9,
+    "items": [
+      {
+        "title": "Mất hơn 1 triệu USD vì lỗi chuyển Bitcoin",
+        "url": "https://vnexpress.net/mat-hon-1-trieu-usd-vi-loi-chuyen-bitcoin-5156486.html",
+        "source": "vnexpress.net",
+        "published": "20261215T114500Z",
+        "language": "Vietnamese"
+      },
+      {
+        "title": "Bitcoin weakens as macro headwinds compound security concerns",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
+        "source": "thehindubusinessline.com",
+        "published": "20261215T043000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin output type proposal pairs P - 521 with SHRINCS",
+        "url": "https://techreport.com/news/software/p521-shrincs-bitcoin-output-type/",
+        "source": "techreport.com",
+        "published": "20261215T043000Z",
+        "language": "English"
+      },
+      {
+        "title": "Kutluhan Akçın - 47 . 500 Dolarda soluklanan Bitcoin : Dokuz haftalık kabus bitti ama şimdi sahnede Trump var",
+        "url": "https://www.haberler.com/yazarlar/kutluhan-akcin/47500-dolarda-soluklanan-bitcoin-dokuz-haftalik-kabus-bitti-ama-simdi-sahnede-trump-var-7643/",
+        "source": "haberler.com",
+        "published": "20261215T033000Z",
+        "language": "Turkish"
+      },
+      {
+        "title": "Bitmine Immersion Technologies ( BMNR ) gibt bekannt , dass der ETH - Bestand 6 , 109 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9 , 5 Milliarden US - Dollar beläuf...",
+        "url": "https://www.wallstreet-online.de/nachricht/21839211-bitmine-immersion-technologies-bmnr-bekannt-eth-bestand-6-109-millionen-token-erreicht-gesamtbestand-kryptowaehrungen-barmitteln-marktfaehigen-wertpapieren-9-5-milliarden-us-dollar-belaeuft",
+        "source": "wallstreet-online.de",
+        "published": "20261215T033000Z",
+        "language": "German"
+      },
+      {
+        "title": "Harga Kripto 15 Desember 2026 : Bitcoin Merosot , Zcash Anjlok 11 , 39 % ",
+        "url": "https://www.liputan6.com/bisnis/read/8354327/harga-kripto-15-desember-2026-bitcoin-merosot-zcash-anjlok-1139",
+        "source": "liputan6.com",
+        "published": "20261215T033000Z",
+        "language": "Indonesian"
+      },
+      {
+        "title": "EQS - News : Bitmine Immersion Technologies ( BMNR ) gibt bekannt , dass der ETH - Bestand 6 , 109 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9 , 5 Milliarden US - ...",
+        "url": "https://www.wallstreet-online.de/nachricht/21839220-eqs-news-bitmine-immersion-technologies-bmnr-bekannt-eth-bestand-6-109-millionen-token-erreicht-gesamtbestand-kryptowaehrungen-barmitteln-marktfaehigen-wertpapieren-9-5-milliarden-us-dollar-belaeuft",
+        "source": "wallstreet-online.de",
+        "published": "20261215T033000Z",
+        "language": "German"
+      },
+      {
+        "title": "Giancarlo Devasini , the Tether billionaire who became Italy richest man",
+        "url": "https://www.repubblica.it/en/europe/people/2026/12/14/news/giancarlo_devasini_tether_bitcoin_juventus_richest_italian-425793725/",
+        "source": "repubblica.it",
+        "published": "20261215T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin : Dollar - Stärke trifft Krypto - Angst",
+        "url": "https://www.boerse-express.com/news/articles/bitcoin-dollar-staerke-trifft-krypto-angst-971779",
+        "source": "boerse-express.com",
+        "published": "20261214T174500Z",
+        "language": "German"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [
-      {
-        "txid": "225dbdfa89eee0f33da40ef30ba6e6cbc2e2bd4868ca6ac6ea13147f2d7613f6",
-        "block_time": 1797312816,
-        "approx_btc_value": 1000.0038,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/225dbdfa89eee0f33da40ef30ba6e6cbc2e2bd4868ca6ac6ea13147f2d7613f6"
-      },
-      {
-        "txid": "f6c42f6543b101265a06307de99aa02c4e9936f49649875aa4253970974fbe35",
-        "block_time": 1797310756,
-        "approx_btc_value": 1000.0022,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/f6c42f6543b101265a06307de99aa02c4e9936f49649875aa4253970974fbe35"
-      }
-    ],
+    "large_transfers": [],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3114170.81000000933",
-    "open_interest_unit": "31141.7081000000933",
-    "open_interest_value_usdt": "1387792851.42678415780254",
-    "latest_funding_rate": "0.0000663228960937",
-    "funding_time": "1797321600000",
+    "open_interest_contracts": "3046229.31000000855",
+    "open_interest_unit": "30462.2931000000855",
+    "open_interest_value_usdt": "1356586437.31023380759715",
+    "latest_funding_rate": "0.0000356163670702",
+    "funding_time": "1797408000000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "153801.3271",
-    "base_volume_24h": "15380132.71",
-    "last_price": "44563.3",
+    "quote_volume_24h": "228546.3036",
+    "base_volume_24h": "22854630.36",
+    "last_price": "44525.6",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-15T05:29:13.186095+00:00",
+    "retrieved_at": "2026-12-16T01:29:03.155073+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
