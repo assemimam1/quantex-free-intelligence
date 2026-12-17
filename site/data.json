@@ -1,76 +1,32 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-17T08:42:56.353175+00:00",
+  "generated_at": "2026-12-17T15:37:43.063200+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "connected",
-    "window_hours": 48,
-    "count": 4,
-    "items": [
-      {
-        "title": "Linux VPS для запуска blockchain - ноды : настройка , требования и оплата Bitcoin",
-        "url": "https://kp.md/science/linux-vps-dlya-blockchain-nody/",
-        "source": "kp.md",
-        "published": "20261216T211500Z",
-        "language": "Russian"
-      },
-      {
-        "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
-        "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
-        "source": "forexcrunch.com",
-        "published": "20261216T073000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Price Below $45K : Binance Loss Inflows Hit 14 , 600 BTC",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
-        "source": "newsbtc.com",
-        "published": "20261216T053000Z",
-        "language": "English"
-      },
-      {
-        "title": "Mất hơn 1 triệu USD vì lỗi chuyển Bitcoin",
-        "url": "https://vnexpress.net/mat-hon-1-trieu-usd-vi-loi-chuyen-bitcoin-5156486.html",
-        "source": "vnexpress.net",
-        "published": "20261215T114500Z",
-        "language": "Vietnamese"
-      }
-    ],
-    "filter": "Crypto-related headline keyword filter"
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
   },
   "btc_onchain_large_transfers": {
-    "status": "connected",
-    "network": "Bitcoin",
-    "scanned_blocks": 3,
-    "large_transfers": [
-      {
-        "txid": "a453f303aad7e57243764b23cab134233135cf3f891afd0e6845949b2073b1f5",
-        "block_time": 1797496034,
-        "approx_btc_value": 255.3352,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/a453f303aad7e57243764b23cab134233135cf3f891afd0e6845949b2073b1f5"
-      }
-    ],
-    "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3193482.07000000852",
-    "open_interest_unit": "31934.8207000000852",
-    "open_interest_value_usdt": "1443817952.59598385201128",
-    "latest_funding_rate": "0.0000668060573623",
+    "open_interest_contracts": "3132831.58000000985",
+    "open_interest_unit": "31328.3158000000985",
+    "open_interest_value_usdt": "1421284234.2249244686889",
+    "latest_funding_rate": "0.0000614380939782",
     "funding_time": "1797523200000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "205472.714",
-    "base_volume_24h": "20547271.4",
-    "last_price": "45225.4",
+    "quote_volume_24h": "210040.4555",
+    "base_volume_24h": "21004045.55",
+    "last_price": "45396.3",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-17T08:43:14.592838+00:00",
+    "retrieved_at": "2026-12-17T15:40:36.598924+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
