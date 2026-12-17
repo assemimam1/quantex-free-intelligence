@@ -1,6 +1,6 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-16T21:30:28.290294+00:00",
+  "generated_at": "2026-12-17T02:02:59.533584+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
@@ -13,12 +13,124 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "cc3c3ec58312270a9f368cbbdc935fd7dff319576bf087cefaa3bd74de9e776f",
-        "block_time": 1797455707,
-        "approx_btc_value": 270.8448,
+        "txid": "b4ef7a67bc9c410a5217b892fec5f5061a7c8420cc016fc06a992669728fd988",
+        "block_time": 1797472962,
+        "approx_btc_value": 132.301,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/cc3c3ec58312270a9f368cbbdc935fd7dff319576bf087cefaa3bd74de9e776f"
+        "explorer": "https://mempool.space/tx/b4ef7a67bc9c410a5217b892fec5f5061a7c8420cc016fc06a992669728fd988"
+      },
+      {
+        "txid": "13d4441c2092f3ed3123b82d7f37b03d7de688036c99a26869e09a85942db14a",
+        "block_time": 1797468878,
+        "approx_btc_value": 300.0006,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/13d4441c2092f3ed3123b82d7f37b03d7de688036c99a26869e09a85942db14a"
+      },
+      {
+        "txid": "aff0d0f3af0ad7cc1927275e04bea6abd1ee3b936599df4065ea7dd86c8009a2",
+        "block_time": 1797468878,
+        "approx_btc_value": 300.0005,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/aff0d0f3af0ad7cc1927275e04bea6abd1ee3b936599df4065ea7dd86c8009a2"
+      },
+      {
+        "txid": "297d8e4cfd893efd9e66b209d1cda10bc2c104782811156c35c2932dfb17532c",
+        "block_time": 1797468878,
+        "approx_btc_value": 350.0003,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/297d8e4cfd893efd9e66b209d1cda10bc2c104782811156c35c2932dfb17532c"
+      },
+      {
+        "txid": "4e7930a5e6a05ea82c8871c3af037f644f21394030abc44ae91d0e4c28825935",
+        "block_time": 1797468878,
+        "approx_btc_value": 300.0003,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/4e7930a5e6a05ea82c8871c3af037f644f21394030abc44ae91d0e4c28825935"
+      },
+      {
+        "txid": "130243fb357df589f8be1e9b9ffdbe48161d8c8f51144a32cc758f06c127d067",
+        "block_time": 1797468878,
+        "approx_btc_value": 300.0003,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/130243fb357df589f8be1e9b9ffdbe48161d8c8f51144a32cc758f06c127d067"
+      },
+      {
+        "txid": "952ef5b625e4ea8adcadeab1901580043b2f4b45f9ac8d953e294feba00d446f",
+        "block_time": 1797468878,
+        "approx_btc_value": 293.6409,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/952ef5b625e4ea8adcadeab1901580043b2f4b45f9ac8d953e294feba00d446f"
+      },
+      {
+        "txid": "aa0e0fe58ad14387c4ce4e1294d3701cbb2f591af86a117e079cc3df005f7680",
+        "block_time": 1797468878,
+        "approx_btc_value": 2878.6242,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/aa0e0fe58ad14387c4ce4e1294d3701cbb2f591af86a117e079cc3df005f7680"
+      },
+      {
+        "txid": "50699d88d4e1cda0a5efca0c83f84a341ebadda47025077bf6726a1dd7714cbb",
+        "block_time": 1797468878,
+        "approx_btc_value": 634.1101,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/50699d88d4e1cda0a5efca0c83f84a341ebadda47025077bf6726a1dd7714cbb"
+      },
+      {
+        "txid": "3a9b46a5527900f66f8c1af255d3c1185acf233b9db3e15ebccecc7d6dbe90ca",
+        "block_time": 1797468878,
+        "approx_btc_value": 605.0003,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/3a9b46a5527900f66f8c1af255d3c1185acf233b9db3e15ebccecc7d6dbe90ca"
+      },
+      {
+        "txid": "0456c6f17466e46a64a1d6ca54ea3b063161b230fad171f57acc3f907c0bee0b",
+        "block_time": 1797468878,
+        "approx_btc_value": 420.0001,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/0456c6f17466e46a64a1d6ca54ea3b063161b230fad171f57acc3f907c0bee0b"
+      },
+      {
+        "txid": "3bea8d495c8c44ad460dd0c74ba838c2b939a7ebe1e11793131070ee34f838a2",
+        "block_time": 1797468878,
+        "approx_btc_value": 300.0002,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/3bea8d495c8c44ad460dd0c74ba838c2b939a7ebe1e11793131070ee34f838a2"
+      },
+      {
+        "txid": "c27a8e2e191542ae30a72e2b432dff19460b8944401c2894d8bdc9d960d796c4",
+        "block_time": 1797468878,
+        "approx_btc_value": 290.8044,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/c27a8e2e191542ae30a72e2b432dff19460b8944401c2894d8bdc9d960d796c4"
+      },
+      {
+        "txid": "f15c70a3d6816f5e2483c10f92362f186a605329719ffa83b04113776ab65cd4",
+        "block_time": 1797468878,
+        "approx_btc_value": 2878.6241,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/f15c70a3d6816f5e2483c10f92362f186a605329719ffa83b04113776ab65cd4"
+      },
+      {
+        "txid": "3ea9427230a3c1660aee24be556a8e33efa97b105adc997b1c37f5e4149ec3e2",
+        "block_time": 1797468878,
+        "approx_btc_value": 2878.6245,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/3ea9427230a3c1660aee24be556a8e33efa97b105adc997b1c37f5e4149ec3e2"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -27,18 +139,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3216800.43000001121",
-    "open_interest_unit": "32168.0043000001121",
-    "open_interest_value_usdt": "1413362388.12867492532649",
-    "latest_funding_rate": "0.0000955566698466",
-    "funding_time": "1797465600000",
+    "open_interest_contracts": "3119884.6400000087",
+    "open_interest_unit": "31198.846400000087",
+    "open_interest_value_usdt": "1402821809.6449639118593",
+    "latest_funding_rate": "0.0000365246134697",
+    "funding_time": "1797494400000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "211327.9626",
-    "base_volume_24h": "21132796.26",
-    "last_price": "43948.4",
+    "quote_volume_24h": "221492.6933",
+    "base_volume_24h": "22149269.33",
+    "last_price": "44951.8",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-16T21:30:46.464426+00:00",
+    "retrieved_at": "2026-12-17T02:03:17.631860+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
