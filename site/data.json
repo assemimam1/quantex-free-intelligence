@@ -1,52 +1,67 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-17T23:45:45.615369+00:00",
+  "generated_at": "2026-12-18T03:59:09.089566+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 4,
+    "items": [
+      {
+        "title": "Former Beijing official sentenced to 11 years in prison for bribery and money laundering involving Bitcoin",
+        "url": "https://www.globaltimes.cn/page/202612/1376434.shtml",
+        "source": "globaltimes.cn",
+        "published": "20261217T100000Z",
+        "language": "English"
+      },
+      {
+        "title": "Linux VPS для запуска blockchain - ноды : настройка , требования и оплата Bitcoin",
+        "url": "https://kp.md/science/linux-vps-dlya-blockchain-nody/",
+        "source": "kp.md",
+        "published": "20261216T211500Z",
+        "language": "Russian"
+      },
+      {
+        "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
+        "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
+        "source": "forexcrunch.com",
+        "published": "20261216T073000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Price Below $45K : Binance Loss Inflows Hit 14 , 600 BTC",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
+        "source": "newsbtc.com",
+        "published": "20261216T053000Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [
-      {
-        "txid": "f63433136659479035258f80f85631f8d8cb74fc0a36f2d91f56e4c1fcb9b789",
-        "block_time": 1797550305,
-        "approx_btc_value": 312.989,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/f63433136659479035258f80f85631f8d8cb74fc0a36f2d91f56e4c1fcb9b789"
-      },
-      {
-        "txid": "128ef7592753ed97985ae27c396e6e9e2d76203333c45985bfa020b25bd6b8a4",
-        "block_time": 1797549774,
-        "approx_btc_value": 286.9255,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/128ef7592753ed97985ae27c396e6e9e2d76203333c45985bfa020b25bd6b8a4"
-      }
-    ],
+    "large_transfers": [],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "2992882.11000000819",
-    "open_interest_unit": "29928.8211000000819",
-    "open_interest_value_usdt": "1340455032.30891366814539",
-    "latest_funding_rate": "0.0000575949889504",
-    "funding_time": "1797552000000",
+    "open_interest_contracts": "3181427.15000000839",
+    "open_interest_unit": "31814.2715000000839",
+    "open_interest_value_usdt": "1422836027.14880375227648",
+    "latest_funding_rate": "0.0000270053224769",
+    "funding_time": "1797580800000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "191007.6141",
-    "base_volume_24h": "19100761.41",
-    "last_price": "44738",
+    "quote_volume_24h": "189607.0439",
+    "base_volume_24h": "18960704.39",
+    "last_price": "44712.5",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-17T23:46:00.635140+00:00",
+    "retrieved_at": "2026-12-18T03:59:24.251677+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
