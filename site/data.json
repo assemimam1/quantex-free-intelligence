@@ -1,44 +1,46 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-19T16:32:36.162160+00:00",
+  "generated_at": "2026-12-19T20:01:36.467120+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 1,
+    "items": [
+      {
+        "title": "Bitcoin mất nửa giá trị năm 2026 giữa áp lực vĩ mô và lo ngại bảo mật",
+        "url": "https://kienthuc.net.vn/bitcoin-mat-nua-gia-tri-nam-2026-giua-ap-luc-vi-mo-va-lo-ngai-bao-mat-post1653934.html",
+        "source": "kienthuc.net.vn",
+        "published": "20261219T010000Z",
+        "language": "Vietnamese"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [
-      {
-        "txid": "329c39ec648631db9dc71c4405bb03fb38706f35c59efc6cf7a0427eb7c2133c",
-        "block_time": 1797697697,
-        "approx_btc_value": 254.9492,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/329c39ec648631db9dc71c4405bb03fb38706f35c59efc6cf7a0427eb7c2133c"
-      }
-    ],
+    "large_transfers": [],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3268714.50000001298",
-    "open_interest_unit": "32687.1450000001298",
-    "open_interest_value_usdt": "1542339668.11050612460002",
-    "latest_funding_rate": "0.0000515533881810",
+    "open_interest_contracts": "3234623.85000001149",
+    "open_interest_unit": "32346.2385000001149",
+    "open_interest_value_usdt": "1515980863.65105538505277",
+    "latest_funding_rate": "0.0000650000090823",
     "funding_time": "1797724800000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "126156.7038",
-    "base_volume_24h": "12615670.38",
-    "last_price": "47184.9",
+    "quote_volume_24h": "115760.6947",
+    "base_volume_24h": "11576069.47",
+    "last_price": "46867.4",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-19T16:32:50.807108+00:00",
+    "retrieved_at": "2026-12-19T20:01:59.169789+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
