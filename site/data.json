@@ -1,6 +1,6 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-22T15:13:00.824807+00:00",
+  "generated_at": "2026-12-22T20:57:26.384801+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
@@ -13,12 +13,12 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "5aec9b0d10418d634394c65f99c5eeb0f6bad27b3f43b51f2baf4632ae7f386e",
-        "block_time": 1797949564,
-        "approx_btc_value": 105.7911,
+        "txid": "192561ac123d96c9f4b45a49d71826d26ce19c080ef332def5fbccd0f37329e3",
+        "block_time": 1797971702,
+        "approx_btc_value": 156.2281,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/5aec9b0d10418d634394c65f99c5eeb0f6bad27b3f43b51f2baf4632ae7f386e"
+        "explorer": "https://mempool.space/tx/192561ac123d96c9f4b45a49d71826d26ce19c080ef332def5fbccd0f37329e3"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -27,18 +27,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3186282.38000001603",
-    "open_interest_unit": "31862.8238000001603",
-    "open_interest_value_usdt": "1449086177.31782729026767",
-    "latest_funding_rate": "0.0000664357988603",
-    "funding_time": "1797955200000",
+    "open_interest_contracts": "3079685.65000001419",
+    "open_interest_unit": "30796.8565000001419",
+    "open_interest_value_usdt": "1445561328.51090666058734",
+    "latest_funding_rate": "0.0000773638358623",
+    "funding_time": "1797984000000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "133474.1758",
-    "base_volume_24h": "13347417.58",
-    "last_price": "45429.4",
+    "quote_volume_24h": "140014.1986",
+    "base_volume_24h": "14001419.86",
+    "last_price": "46943.7",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-22T15:13:15.230592+00:00",
+    "retrieved_at": "2026-12-22T20:57:38.203423+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
