@@ -1,78 +1,11 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-22T00:56:26.835084+00:00",
+  "generated_at": "2026-12-22T07:21:18.517982+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "connected",
-    "window_hours": 48,
-    "count": 9,
-    "items": [
-      {
-        "title": "I tried 5 Chrome alternatives , and 1 of them made me rethink my browser",
-        "url": "https://www.howtogeek.com/i-tried-5-chrome-alternatives-and-1-of-them-made-me-rethink-my-browser/",
-        "source": "howtogeek.com",
-        "published": "20261221T233000Z",
-        "language": "English"
-      },
-      {
-        "title": "Nate Allman died at 32 without a will , so under Hawaii law his parents split the crypto founder $1 . 1B estate 50 - 50",
-        "url": "https://www.aol.com/articles/nate-allman-died-32-without-223000000.html",
-        "source": "aol.com",
-        "published": "20261221T233000Z",
-        "language": "English"
-      },
-      {
-        "title": "Coinbase CTO Says 92 % of Its Bitcoin Is in Quantum - Safe Outputs",
-        "url": "https://econotimes.com/Coinbase-CTO-Says-92-of-Its-Bitcoin-Is-in-Quantum-Safe-Outputs-1788594",
-        "source": "econotimes.com",
-        "published": "20261221T231500Z",
-        "language": "English"
-      },
-      {
-        "title": "Coinbase CEO Says Most Tokens Were  Noise and Speculation  After Operating a Crypto Casino for a Decade",
-        "url": "https://www.aol.com/articles/coinbase-ceo-says-most-tokens-220046000.html",
-        "source": "aol.com",
-        "published": "20261221T231500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin technicals : Weekend rally fails as sellers take back control below the 100 and 200 - hour MAs",
-        "url": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/",
-        "source": "investinglive.com",
-        "published": "20261221T231500Z",
-        "language": "English"
-      },
-      {
-        "title": "Aktueller Marktbericht zu Bitcoinkurs , Etherkurs und Ripplekurs",
-        "url": "https://www.finanzen.ch/nachrichten/devisen/aktueller-marktbericht-zu-bitcoinkurs-etherkurs-und-ripplekurs-1036849037",
-        "source": "finanzen.ch",
-        "published": "20261221T131500Z",
-        "language": "German"
-      },
-      {
-        "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-        "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-        "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
-        "language": "English"
-      },
-      {
-        "title": "Hong Kong Tells Crypto Brokers to Halt Withdrawals Without Safeguards",
-        "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-        "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
-        "language": "English"
-      },
-      {
-        "title": "Digitalwährungen im Fokus : Bitcoin & Co . Kursbewegungen am Mittag",
-        "url": "https://www.finanzen.net/nachricht/devisen/digitalwaehrungen-im-fokus-so-bewegen-sich-bitcoin-co-am-sonntagmittag-16126404",
-        "source": "finanzen.net",
-        "published": "20261220T121500Z",
-        "language": "German"
-      }
-    ],
-    "filter": "Crypto-related headline keyword filter"
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -80,12 +13,36 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "b1e44b2ecab4b6f41c1401d4eab343f6f139cec7beda7f2786f29cc70cf6576b",
-        "block_time": 1797900455,
-        "approx_btc_value": 122.4986,
+        "txid": "408f7ca15469869c6f842891c682dc82ffb046e53be6fe3d01ea54fb9cc3b71c",
+        "block_time": 1797922612,
+        "approx_btc_value": 400.0022,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/b1e44b2ecab4b6f41c1401d4eab343f6f139cec7beda7f2786f29cc70cf6576b"
+        "explorer": "https://mempool.space/tx/408f7ca15469869c6f842891c682dc82ffb046e53be6fe3d01ea54fb9cc3b71c"
+      },
+      {
+        "txid": "34f5c0a42a9b8866233a87729b33d51c27a8cbe3c2a65a4c830bb8e67bf43f38",
+        "block_time": 1797922400,
+        "approx_btc_value": 222.583,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/34f5c0a42a9b8866233a87729b33d51c27a8cbe3c2a65a4c830bb8e67bf43f38"
+      },
+      {
+        "txid": "3127668574f7df3b12d9fa570644fe1b474c71bea537e22c0523913b8ae0100a",
+        "block_time": 1797922400,
+        "approx_btc_value": 1000.0024,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/3127668574f7df3b12d9fa570644fe1b474c71bea537e22c0523913b8ae0100a"
+      },
+      {
+        "txid": "4e23af8f4c4dc4b89972278d823c77424bd4503893a34829ff24f405895c0285",
+        "block_time": 1797921281,
+        "approx_btc_value": 1000.0026,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/4e23af8f4c4dc4b89972278d823c77424bd4503893a34829ff24f405895c0285"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -94,18 +51,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3123812.82000001415",
-    "open_interest_unit": "31238.1282000001415",
-    "open_interest_value_usdt": "1407230818.21770637436275",
-    "latest_funding_rate": "-0.0000062029892019",
+    "open_interest_contracts": "3157244.5800000139",
+    "open_interest_unit": "31572.445800000139",
+    "open_interest_value_usdt": "1416027351.3745862341639",
+    "latest_funding_rate": "0.0000226393419424",
     "funding_time": "1797926400000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "142665.6804",
-    "base_volume_24h": "14266568.04",
-    "last_price": "45037.3",
+    "quote_volume_24h": "148726.8648",
+    "base_volume_24h": "14872686.48",
+    "last_price": "44850.2",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-22T00:56:44.869109+00:00",
+    "retrieved_at": "2026-12-22T07:21:33.607217+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
