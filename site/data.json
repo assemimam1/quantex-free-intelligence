@@ -1,11 +1,85 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-23T01:09:22.684459+00:00",
+  "generated_at": "2026-12-23T07:37:51.517666+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 10,
+    "items": [
+      {
+        "title": "Bitcoin po përjeton vitin më të keq që nga 2022 - shi , çfarë i pret investitorët në vitin 2027 ? ",
+        "url": "https://zhurnal.mk/bitcoin-po-perjeton-vitin-me-te-keq-qe-nga-2022-shi-cfare-i-pret-investitoret-ne-vitin-2027/",
+        "source": "zhurnal.mk",
+        "published": "20261222T181500Z",
+        "language": "Albanian"
+      },
+      {
+        "title": "The Crypto Tax Mistake to Avoid Before Year - End | Opinion",
+        "url": "https://www.newsweek.com/crypto-investors-tax-mistakes-year-end-checklist-12850789",
+        "source": "newsweek.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
+        "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
+        "source": "bravenewcoin.com",
+        "published": "20261222T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
+        "url": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
+        "source": "finanzen.net",
+        "published": "20261222T063000Z",
+        "language": "German"
+      },
+      {
+        "title": "Bank Cyberattacks Double in 2026 as ECB Flags AI , Crypto Risks",
+        "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+        "source": "cointelegraph.com",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
+        "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+        "source": "cointelegraph.com",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Hyperliquid Report Puts Bitcoin Long at 993 . 627 BTC , Worth $44 . 72 Million",
+        "url": "https://econotimes.com/Hyperliquid-Report-Puts-Bitcoin-Long-at-993-627-BTC-Worth-44-72-Million-1788629",
+        "source": "econotimes.com",
+        "published": "20261222T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "NTT DATA , NTT DOCOMO BUSINESS Expand Post - Quantum Cryptography Migration Support for AI - Era Security",
+        "url": "https://www.thefastmode.com/technology-solutions/51870-ntt-data-ntt-docomo-business-expand-post-quantum-cryptography-migration-support-for-ai-era-security",
+        "source": "thefastmode.com",
+        "published": "20261222T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto tycoon Nate Allman death sparks family feud over $1 . 1B fortune",
+        "url": "https://nypost.com/2026/12/21/business/crypto-tycoon-nate-allmans-death-sparks-family-feud-over-1-1b-fortune/",
+        "source": "nypost.com",
+        "published": "20261222T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security ? ",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/will-bitcoin-and-xrp-holders-have-to-move-their-coins-for-quantum-security/",
+        "source": "247wallst.com",
+        "published": "20261222T011500Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -13,28 +87,12 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "d79303a489761cc542b65fe4b3d16c95db3582c87d18e1104e53bef7061fb89f",
-        "block_time": 1797987386,
-        "approx_btc_value": 111.3688,
+        "txid": "120d1611bfe64572b4cd00d3f444ea6f8dd285514b21af7ff9919b8a4905f1d1",
+        "block_time": 1798010153,
+        "approx_btc_value": 143.0,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/d79303a489761cc542b65fe4b3d16c95db3582c87d18e1104e53bef7061fb89f"
-      },
-      {
-        "txid": "93208a8ae0dc5514fdfde32d4fe55e4a30c035d5ab36bb437a1e32b8ca7f2d0d",
-        "block_time": 1797986897,
-        "approx_btc_value": 2145.4597,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/93208a8ae0dc5514fdfde32d4fe55e4a30c035d5ab36bb437a1e32b8ca7f2d0d"
-      },
-      {
-        "txid": "5d29c1c7f2c3c182898d64d9875d3a3ed69fac607c72a7d152b897edd10ecaac",
-        "block_time": 1797986448,
-        "approx_btc_value": 40000.0,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/5d29c1c7f2c3c182898d64d9875d3a3ed69fac607c72a7d152b897edd10ecaac"
+        "explorer": "https://mempool.space/tx/120d1611bfe64572b4cd00d3f444ea6f8dd285514b21af7ff9919b8a4905f1d1"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -43,18 +101,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3120059.70000001354",
-    "open_interest_unit": "31200.5970000001354",
-    "open_interest_value_usdt": "1480109520.7845064231729",
-    "latest_funding_rate": "0.0001000000000000",
+    "open_interest_contracts": "3203511.00000001314",
+    "open_interest_unit": "32035.1100000001314",
+    "open_interest_value_usdt": "1513165606.80600620662644",
+    "latest_funding_rate": "0.0000806167089218",
     "funding_time": "1798012800000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "192272.4973",
-    "base_volume_24h": "19227249.73",
-    "last_price": "47414.4",
+    "quote_volume_24h": "185868.9646",
+    "base_volume_24h": "18586896.46",
+    "last_price": "47234.2",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-23T01:09:39.077505+00:00",
+    "retrieved_at": "2026-12-23T07:38:07.993852+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
