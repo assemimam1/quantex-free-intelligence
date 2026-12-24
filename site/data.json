@@ -1,6 +1,6 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-24T15:49:42.914753+00:00",
+  "generated_at": "2026-12-24T21:00:56.904063+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
@@ -13,12 +13,28 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "9fd8b064413acda618e2a86f443de6688718d503b82868e9084e2a9d1f052a78",
-        "block_time": 1798122716,
-        "approx_btc_value": 142.218,
+        "txid": "bfa071990e808bba4f9509c1306e5da7ee3f7d0e22687910f6696022c466f7b2",
+        "block_time": 1798145812,
+        "approx_btc_value": 250.0,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/9fd8b064413acda618e2a86f443de6688718d503b82868e9084e2a9d1f052a78"
+        "explorer": "https://mempool.space/tx/bfa071990e808bba4f9509c1306e5da7ee3f7d0e22687910f6696022c466f7b2"
+      },
+      {
+        "txid": "4f870758f8bedcf88441cf91895806379e48d579871fe1ecc5a48a12848bb62b",
+        "block_time": 1798145812,
+        "approx_btc_value": 190.957,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/4f870758f8bedcf88441cf91895806379e48d579871fe1ecc5a48a12848bb62b"
+      },
+      {
+        "txid": "e267879636c1a51652557cb1bfc1c5730c9528f22e0444e031864235db25808e",
+        "block_time": 1798143403,
+        "approx_btc_value": 144.5288,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/e267879636c1a51652557cb1bfc1c5730c9528f22e0444e031864235db25808e"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -27,18 +43,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3405928.76000001618",
-    "open_interest_unit": "34059.2876000001618",
-    "open_interest_value_usdt": "1675458099.33424795933032",
-    "latest_funding_rate": "0.0001000000000000",
-    "funding_time": "1798128000000",
+    "open_interest_contracts": "3346114.18000001785",
+    "open_interest_unit": "33461.1418000001785",
+    "open_interest_value_usdt": "1624110131.7749686638902",
+    "latest_funding_rate": "-0.0000244055482729",
+    "funding_time": "1798156800000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "143080.087",
-    "base_volume_24h": "14308008.7",
-    "last_price": "49210",
+    "quote_volume_24h": "170772.9715",
+    "base_volume_24h": "17077297.15",
+    "last_price": "48551.8",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-24T15:49:57.857234+00:00",
+    "retrieved_at": "2026-12-24T21:01:18.087464+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
