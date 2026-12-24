@@ -1,85 +1,11 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-23T21:04:23.439745+00:00",
+  "generated_at": "2026-12-24T01:40:30.706645+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "connected",
-    "window_hours": 48,
-    "count": 10,
-    "items": [
-      {
-        "title": "Bitcoin po përjeton vitin më të keq që nga 2022 - shi , çfarë i pret investitorët në vitin 2027 ? ",
-        "url": "https://zhurnal.mk/bitcoin-po-perjeton-vitin-me-te-keq-qe-nga-2022-shi-cfare-i-pret-investitoret-ne-vitin-2027/",
-        "source": "zhurnal.mk",
-        "published": "20261222T181500Z",
-        "language": "Albanian"
-      },
-      {
-        "title": "The Crypto Tax Mistake to Avoid Before Year - End | Opinion",
-        "url": "https://www.newsweek.com/crypto-investors-tax-mistakes-year-end-checklist-12850789",
-        "source": "newsweek.com",
-        "published": "20261222T181500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
-        "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
-        "source": "bravenewcoin.com",
-        "published": "20261222T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
-        "url": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
-        "source": "finanzen.net",
-        "published": "20261222T063000Z",
-        "language": "German"
-      },
-      {
-        "title": "Bank Cyberattacks Double in 2026 as ECB Flags AI , Crypto Risks",
-        "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
-        "source": "cointelegraph.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
-        "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-        "source": "cointelegraph.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Hyperliquid Report Puts Bitcoin Long at 993 . 627 BTC , Worth $44 . 72 Million",
-        "url": "https://econotimes.com/Hyperliquid-Report-Puts-Bitcoin-Long-at-993-627-BTC-Worth-44-72-Million-1788629",
-        "source": "econotimes.com",
-        "published": "20261222T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "NTT DATA , NTT DOCOMO BUSINESS Expand Post - Quantum Cryptography Migration Support for AI - Era Security",
-        "url": "https://www.thefastmode.com/technology-solutions/51870-ntt-data-ntt-docomo-business-expand-post-quantum-cryptography-migration-support-for-ai-era-security",
-        "source": "thefastmode.com",
-        "published": "20261222T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "Crypto tycoon Nate Allman death sparks family feud over $1 . 1B fortune",
-        "url": "https://nypost.com/2026/12/21/business/crypto-tycoon-nate-allmans-death-sparks-family-feud-over-1-1b-fortune/",
-        "source": "nypost.com",
-        "published": "20261222T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security ? ",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/will-bitcoin-and-xrp-holders-have-to-move-their-coins-for-quantum-security/",
-        "source": "247wallst.com",
-        "published": "20261222T011500Z",
-        "language": "English"
-      }
-    ],
-    "filter": "Crypto-related headline keyword filter"
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -92,18 +18,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3264310.65000001699",
-    "open_interest_unit": "32643.1065000001699",
-    "open_interest_value_usdt": "1537624152.88665800298659",
-    "latest_funding_rate": "0.0000964424136011",
-    "funding_time": "1798070400000",
+    "open_interest_contracts": "3261576.56000001765",
+    "open_interest_unit": "32615.7656000001765",
+    "open_interest_value_usdt": "1535814432.14936831104965",
+    "latest_funding_rate": "0.0000632615055367",
+    "funding_time": "1798099200000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "175731.6003",
-    "base_volume_24h": "17573160.03",
-    "last_price": "47091.3",
+    "quote_volume_24h": "121330.5887",
+    "base_volume_24h": "12133058.87",
+    "last_price": "47097.8",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-23T21:04:40.360052+00:00",
+    "retrieved_at": "2026-12-24T01:40:47.720787+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
