@@ -1,6 +1,6 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-25T08:35:46.482818+00:00",
+  "generated_at": "2026-12-25T16:14:51.091522+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
@@ -11,34 +11,25 @@
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [
-      {
-        "txid": "c1f5d6becec13c5d87cdaf9411e57ea57cf6c8025aadfc8dc4421d7fe8b3b8c0",
-        "block_time": 1798183626,
-        "approx_btc_value": 119.8035,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/c1f5d6becec13c5d87cdaf9411e57ea57cf6c8025aadfc8dc4421d7fe8b3b8c0"
-      }
-    ],
+    "large_transfers": [],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3420188.63000001704",
-    "open_interest_unit": "34201.8863000001704",
-    "open_interest_value_usdt": "1703527552.8304084872832",
-    "latest_funding_rate": "-0.0000061437958786",
-    "funding_time": "1798214400000",
+    "open_interest_contracts": "3508292.52000001734",
+    "open_interest_unit": "35082.9252000001734",
+    "open_interest_value_usdt": "1732219431.750008561625",
+    "latest_funding_rate": "0.0000249491839755",
+    "funding_time": "1798243200000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "196424.8323",
-    "base_volume_24h": "19642483.23",
-    "last_price": "49792.4",
+    "quote_volume_24h": "187871.3693",
+    "base_volume_24h": "18787136.93",
+    "last_price": "49377.2",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-25T08:36:00.525406+00:00",
+    "retrieved_at": "2026-12-25T16:15:03.906964+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
