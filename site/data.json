@@ -1,11 +1,92 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-26T01:28:55.682340+00:00",
+  "generated_at": "2026-12-26T07:44:43.954052+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 11,
+    "items": [
+      {
+        "title": "Bitcoin lên cao nhất 2 tuần",
+        "url": "https://baomoi.com/bitcoin-len-cao-nhat-2-tuan-c56852935.epi",
+        "source": "baomoi.com",
+        "published": "20261226T063000Z",
+        "language": "Vietnamese"
+      },
+      {
+        "title": "How To Tell A Real Momo Or Bank Alert From A Fake One When You Sell Crypto – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/25/how-to-tell-a-real-momo-or-bank-alert-from-a-fake-one-when-you-sell-crypto-17/",
+        "source": "ghanamma.com",
+        "published": "20261225T120000Z",
+        "language": "English"
+      },
+      {
+        "title": "$10 , 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin , Gold And Several Big Tech Stocks . ",
+        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+        "source": "ibtimes.com",
+        "published": "20261225T120000Z",
+        "language": "English"
+      },
+      {
+        "title": "Μεγάλη βουτιά στα crypto Τραμπ – Ρυθμιστικό και πολιτικό  σφυροκόπημα  ",
+        "url": "https://www.sofokleousin.gr/agores/megali-voutia-sta-crypto-tramp-rythmistiko-kai-politiko-sfyrokopi",
+        "source": "sofokleousin.gr",
+        "published": "20261225T120000Z",
+        "language": "Greek"
+      },
+      {
+        "title": "Bitcoin Has Never Done This Before . Could This Be the Biggest  Buy  Signal Ever ? ",
+        "url": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/",
+        "source": "fool.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin nimmt Kurs auf 50 . 000 $ - ist die Korrektur beendet ? ",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70468406-bitcoin-nimmt-kurs-auf-50-000-dollar-ist-die-korrektur-beendet-013.htm",
+        "source": "finanznachrichten.de",
+        "published": "20261225T101500Z",
+        "language": "German"
+      },
+      {
+        "title": "Raliul de Crăciun : Bitcoin la 50 000 de dolari , piața a crescut cu 59 de miliarde de dolari într - o singură zi",
+        "url": "https://news.yam.md/ro/story/100771749",
+        "source": "news.yam.md",
+        "published": "20261225T101500Z",
+        "language": "Romanian"
+      },
+      {
+        "title": "How To Tell A Real Momo Or Bank Alert From A Fake One When You Sell Crypto – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/25/how-to-tell-a-real-momo-or-bank-alert-from-a-fake-one-when-you-sell-crypto-10/",
+        "source": "ghanamma.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "BTCUSD : Bitcoin Hits $50 , 000 Just in Time for Christmas . But a $10 Billion Test Is Here",
+        "url": "https://cedarnews.net/newstasks/1339409/btcusd-bitcoin-hits-50-000-just-time/",
+        "source": "cedarnews.net",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto on Christmas : Bitcoin ( BTC ) Nears $50K as Ethereum ( ETH ) and XRP Extend Recovery",
+        "url": "https://bravenewcoin.com/insights/crypto-on-christmas-bitcoin-btc-nears-50k-as-ethereum-eth-and-xrp-extend-recovery",
+        "source": "bravenewcoin.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin ETFs lose $902m as analyst warns of $40 , 000 retest – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/25/bitcoin-etfs-lose-902m-as-analyst-warns-of-40000-retest/",
+        "source": "ghanamma.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -13,12 +94,76 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "e7981fad043509ff10e1f3772c85d3173580e3f8e6a50534359131ff44db5703",
-        "block_time": 1798247246,
-        "approx_btc_value": 153.1797,
+        "txid": "ee55834074ef1a11d85194a34876ea12e2c730dffd1cc0853e7c76e8f2bf7f86",
+        "block_time": 1798270596,
+        "approx_btc_value": 100.8133,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/e7981fad043509ff10e1f3772c85d3173580e3f8e6a50534359131ff44db5703"
+        "explorer": "https://mempool.space/tx/ee55834074ef1a11d85194a34876ea12e2c730dffd1cc0853e7c76e8f2bf7f86"
+      },
+      {
+        "txid": "23d8ac1c62d72440854981db70cbd9b9fdc995fdf55c5dbd8a765bc9cee99abe",
+        "block_time": 1798270596,
+        "approx_btc_value": 100.8075,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/23d8ac1c62d72440854981db70cbd9b9fdc995fdf55c5dbd8a765bc9cee99abe"
+      },
+      {
+        "txid": "bfc5df0aac2e4c0b3ed630e6c08f79269ebb09e7ab5249ea103402f7a8085b86",
+        "block_time": 1798270596,
+        "approx_btc_value": 100.7851,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/bfc5df0aac2e4c0b3ed630e6c08f79269ebb09e7ab5249ea103402f7a8085b86"
+      },
+      {
+        "txid": "4d967c3c3e5721102b41661320312e46fd283404bd431040f1e2526453e86680",
+        "block_time": 1798270596,
+        "approx_btc_value": 100.7838,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/4d967c3c3e5721102b41661320312e46fd283404bd431040f1e2526453e86680"
+      },
+      {
+        "txid": "197a7449a65e6dd468a1cda0bdc5b7eec553ad6c606d1b5918e567b136a8499a",
+        "block_time": 1798270596,
+        "approx_btc_value": 100.7102,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/197a7449a65e6dd468a1cda0bdc5b7eec553ad6c606d1b5918e567b136a8499a"
+      },
+      {
+        "txid": "c01a4791bdef6a94a5018ff6d8edc4a090de97cd32f676f75887c38d41a5efa9",
+        "block_time": 1798269714,
+        "approx_btc_value": 100.9137,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/c01a4791bdef6a94a5018ff6d8edc4a090de97cd32f676f75887c38d41a5efa9"
+      },
+      {
+        "txid": "e35d9ad00b98b774a69cf26242fefe1108fabb2c5f44799afe26fb5db67ca8a4",
+        "block_time": 1798269714,
+        "approx_btc_value": 100.9073,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/e35d9ad00b98b774a69cf26242fefe1108fabb2c5f44799afe26fb5db67ca8a4"
+      },
+      {
+        "txid": "3d24e7f955edbeeb3dd6f90a05db72e1fd5a939f6c9c127ea8dc7f5f3782de6a",
+        "block_time": 1798268636,
+        "approx_btc_value": 100.9235,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/3d24e7f955edbeeb3dd6f90a05db72e1fd5a939f6c9c127ea8dc7f5f3782de6a"
+      },
+      {
+        "txid": "224abc22ac20fc4ec6557eb13561065a0e46e26fd4873ff8c7a0beb22b8074d3",
+        "block_time": 1798268636,
+        "approx_btc_value": 100.9155,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/224abc22ac20fc4ec6557eb13561065a0e46e26fd4873ff8c7a0beb22b8074d3"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -27,18 +172,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3449275.54000001785",
-    "open_interest_unit": "34492.7554000001785",
-    "open_interest_value_usdt": "1724210059.8330489227866",
-    "latest_funding_rate": "0.0000314832966084",
+    "open_interest_contracts": "3473946.10000001796",
+    "open_interest_unit": "34739.4610000001796",
+    "open_interest_value_usdt": "1703018700.81860880445896",
+    "latest_funding_rate": "-0.0000102971163163",
     "funding_time": "1798272000000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "150164.9731",
-    "base_volume_24h": "15016497.31",
-    "last_price": "49987.7",
+    "quote_volume_24h": "152539.4477",
+    "base_volume_24h": "15253944.77",
+    "last_price": "49028.2",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-26T01:29:08.271623+00:00",
+    "retrieved_at": "2026-12-26T07:45:01.704933+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
