@@ -1,6 +1,6 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-25T21:25:40.769772+00:00",
+  "generated_at": "2026-12-26T01:28:55.682340+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
@@ -13,35 +13,40 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "fe3c8b657c707a235dae9ca91802ddf3c7f2dcbecd9f617c11c4e3d980671579",
-        "block_time": 1798233194,
-        "approx_btc_value": 222.8464,
+        "txid": "e7981fad043509ff10e1f3772c85d3173580e3f8e6a50534359131ff44db5703",
+        "block_time": 1798247246,
+        "approx_btc_value": 153.1797,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/fe3c8b657c707a235dae9ca91802ddf3c7f2dcbecd9f617c11c4e3d980671579"
+        "explorer": "https://mempool.space/tx/e7981fad043509ff10e1f3772c85d3173580e3f8e6a50534359131ff44db5703"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
-    "symbol": "BTCUSDT",
-    "instrument": "BTCUSDT linear perpetual",
-    "open_interest_contracts": "71082.68",
-    "open_interest_unit": "BTC",
-    "open_interest_value_usdt": "3516880989.07",
-    "latest_funding_rate": "0.00001005",
-    "funding_time": "1798243200000",
-    "price_change_percent_24h": "2.1667",
-    "quote_volume_24h": "4497621139.6612",
-    "base_volume_24h": "90592.1720",
-    "last_price": "49472.60",
-    "source": "Bybit V5 public market API",
-    "source_endpoint": "/v5/market/tickers",
-    "retrieved_at": "2026-12-25T21:25:54.584964+00:00",
-    "provider": "Bybit",
-    "fallback_used": false,
-    "provider_errors": []
+    "symbol": "BTC-USDT-SWAP",
+    "instrument": "BTC-USDT perpetual swap",
+    "open_interest_contracts": "3449275.54000001785",
+    "open_interest_unit": "34492.7554000001785",
+    "open_interest_value_usdt": "1724210059.8330489227866",
+    "latest_funding_rate": "0.0000314832966084",
+    "funding_time": "1798272000000",
+    "price_change_percent_24h": null,
+    "quote_volume_24h": "150164.9731",
+    "base_volume_24h": "15016497.31",
+    "last_price": "49987.7",
+    "source": "OKX V5 public market API (fallback)",
+    "source_endpoint": "ticker + open-interest + funding-rate",
+    "retrieved_at": "2026-12-26T01:29:08.271623+00:00",
+    "provider": "OKX",
+    "fallback_used": true,
+    "provider_errors": [
+      {
+        "provider": "Bybit",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
   },
   "sources": {
     "news": "GDELT DOC API (crypto-keyword filtered)",
