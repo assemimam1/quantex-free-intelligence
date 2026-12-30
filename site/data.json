@@ -1,11 +1,57 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-30T11:34:00.089821+00:00",
+  "generated_at": "2026-12-30T19:03:10.420706+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 6,
+    "items": [
+      {
+        "title": "North Korea stole record US$7bil in cryptocurrency in 2026",
+        "url": "https://article.wn.com/view/2026/12/30/North_Korea_stole_record_US7bil_in_cryptocurrency_in_2026/",
+        "source": "article.wn.com",
+        "published": "20261230T180000Z",
+        "language": "English"
+      },
+      {
+        "title": "Two arrested for cryptocurrency transactions worth over Rs 556 . 7 million - myRepublica - The New York Times Partner , Latest news of Nepal in English , Latest News Articles",
+        "url": "https://myrepublica.com/news/two-arrested-for-cryptocurrency-transactions-worth-over-rs-5567-million-94-47.html",
+        "source": "myrepublica.com",
+        "published": "20261230T180000Z",
+        "language": "English"
+      },
+      {
+        "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality ? ",
+        "url": "https://www.aol.com/articles/major-bitcoin-price-predictions-2026-170006000.html",
+        "source": "aol.com",
+        "published": "20261230T180000Z",
+        "language": "English"
+      },
+      {
+        "title": "Vietnam Launches Its First Cryptocurrency Exchange",
+        "url": "https://www.fixygen.ua/news/20261230/vietnam-launches-its-first-cryptocurrency-exchange.html",
+        "source": "fixygen.ua",
+        "published": "20261230T180000Z",
+        "language": "English"
+      },
+      {
+        "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality ? ",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/30/which-major-bitcoin-price-predictions-for-2026-came-closest-to-reality/",
+        "source": "247wallst.com",
+        "published": "20261230T174500Z",
+        "language": "English"
+      },
+      {
+        "title": "Magma Finance Rises 36 . 68 % to Lead Dec . 30 Crypto Market Gains",
+        "url": "https://econotimes.com/Magma-Finance-Rises-36-68-to-Lead-Dec-30-Crypto-Market-Gains-1790839",
+        "source": "econotimes.com",
+        "published": "20261230T170000Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -13,20 +59,12 @@
     "scanned_blocks": 3,
     "large_transfers": [
       {
-        "txid": "5ef3ba7047814dfd79193e7cfcda817de9deae0aaf01cb914589475100e3384b",
-        "block_time": 1798629495,
-        "approx_btc_value": 182.9807,
+        "txid": "43bf10f336de8f8fe939d030e5d12ed3af8026f7e394489516045ceb72fb6a5f",
+        "block_time": 1798656917,
+        "approx_btc_value": 113.2828,
         "classification": "large_onchain_transfer_unlabeled",
         "direction": "unknown",
-        "explorer": "https://mempool.space/tx/5ef3ba7047814dfd79193e7cfcda817de9deae0aaf01cb914589475100e3384b"
-      },
-      {
-        "txid": "e60c5306cab4ab550489033fd0d6552a1878ec313f78984dd50282876a88a5a1",
-        "block_time": 1798629495,
-        "approx_btc_value": 101.1346,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/e60c5306cab4ab550489033fd0d6552a1878ec313f78984dd50282876a88a5a1"
+        "explorer": "https://mempool.space/tx/43bf10f336de8f8fe939d030e5d12ed3af8026f7e394489516045ceb72fb6a5f"
       }
     ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
@@ -35,18 +73,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3355825.45000001499",
-    "open_interest_unit": "33558.2545000001499",
-    "open_interest_value_usdt": "1640720111.53765732886583",
-    "latest_funding_rate": "0.0000134753771750",
-    "funding_time": "1798646400000",
+    "open_interest_contracts": "3281704.31000001133",
+    "open_interest_unit": "32817.0431000001133",
+    "open_interest_value_usdt": "1585604662.94115547425945",
+    "latest_funding_rate": "0.0000332993875325",
+    "funding_time": "1798675200000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "113232.4061",
-    "base_volume_24h": "11323240.61",
-    "last_price": "48902.3",
+    "quote_volume_24h": "115839.2264",
+    "base_volume_24h": "11583922.64",
+    "last_price": "48307.6",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-30T11:34:16.203368+00:00",
+    "retrieved_at": "2026-12-30T19:03:31.824598+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
