@@ -1,44 +1,158 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2026-12-29T23:06:19.775977+00:00",
+  "generated_at": "2026-12-30T03:37:54.494962+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 17,
+    "items": [
+      {
+        "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-64/",
+        "source": "ghanamma.com",
+        "published": "20261230T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "Argentina bars crypto from $500K citizenship program",
+        "url": "https://www.forexcrunch.com/blog/2026/12/30/argentina-bars-crypto-citizenship-by-investment-2/",
+        "source": "forexcrunch.com",
+        "published": "20261230T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "Argentina Bars Crypto Payments for Investment Citizenship",
+        "url": "https://econotimes.com/Argentina-Bars-Crypto-Payments-for-Investment-Citizenship-1790628",
+        "source": "econotimes.com",
+        "published": "20261230T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "India not yet ready for crypto rules : Parliament panel",
+        "url": "https://dailypioneer.com/law-justice/india-not-yet-ready-for-crypto-rules-parliament-panel",
+        "source": "dailypioneer.com",
+        "published": "20261230T024500Z",
+        "language": "English"
+      },
+      {
+        "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-63/",
+        "source": "ghanamma.com",
+        "published": "20261230T024500Z",
+        "language": "English"
+      },
+      {
+        "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal - Powered Bitcoin Miners",
+        "url": "https://www.aol.com/articles/kazakhstan-stockpiling-crypto-coal-powered-010413000.html",
+        "source": "aol.com",
+        "published": "20261230T021500Z",
+        "language": "English"
+      },
+      {
+        "title": "2027新手如何註冊OKX ？ 手把手教學填寫邀請碼 【 BTC45 】 享20 % 手續費永久折扣與最高6200 USDT新手禮包全攻略 - EchoVoyager 的部落格",
+        "url": "http://blog.udn.com/5d7c8862/193328024",
+        "source": "blog.udn.com",
+        "published": "20261230T021500Z",
+        "language": "Chinese"
+      },
+      {
+        "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-61/",
+        "source": "ghanamma.com",
+        "published": "20261230T021500Z",
+        "language": "English"
+      },
+      {
+        "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal - Powered Bitcoin Miners Kazakhstan Adds Coal - Mined Bitcoin to State Crypto Reserve",
+        "url": "https://gizmodo.com/kazakhstan-is-stockpiling-crypto-through-its-coal-powered-bitcoin-miners-2000858390",
+        "source": "gizmodo.com",
+        "published": "20261230T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "The battle for bitcoin future is about to begin",
+        "url": "https://www.watoday.com.au/business/markets/the-battle-for-bitcoins-future-is-about-to-begin-20261230-p61owe.html",
+        "source": "watoday.com.au",
+        "published": "20261230T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-58/",
+        "source": "ghanamma.com",
+        "published": "20261230T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Harga Bitcoin Tertekan , Investor Masih Terjebak Ketakutan Ekstrem",
+        "url": "https://www.beritasatu.com/ekonomi/3052432/harga-bitcoin-tertekan-investor-masih-terjebak-ketakutan-ekstrem",
+        "source": "beritasatu.com",
+        "published": "20261230T013000Z",
+        "language": "Indonesian"
+      },
+      {
+        "title": "Bitcoin mining difficulty sees first yearly drop in history as energy wars intensify – NaturalNews . com",
+        "url": "https://www.naturalnews.com/2026-12-29-bitcoin-mining-difficulty-sees-first-yearly-drop.html",
+        "source": "naturalnews.com",
+        "published": "20261230T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "North Korea stole record US$7bil in cryptocurrency in 2026 , says Seoul",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/north-korea-stole-record-us-7bil-in-cryptocurrency-in-2026-says-seoul",
+        "source": "freemalaysiatoday.com",
+        "published": "20261230T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-56/",
+        "source": "ghanamma.com",
+        "published": "20261230T010000Z",
+        "language": "English"
+      },
+      {
+        "title": "What happens to bitcoin if Satoshi $53 billion stash finally moves ? ",
+        "url": "https://investinglive.com/education/what-happens-to-bitcoin-if-satoshi-s-53-billion-stash-finally-moves/",
+        "source": "investinglive.com",
+        "published": "20261230T010000Z",
+        "language": "English"
+      },
+      {
+        "title": "investingLive Americas FX news wrap 29 Dec : It a Wrap : US stocks slip as the 10 - year yield extends above 5 %. Gold and Bitcoin tumble",
+        "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+        "source": "investinglive.com",
+        "published": "20261230T010000Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [
-      {
-        "txid": "ecb933c5047573cbd74460c486fd51c5c343c18c905e0f053bf4e1ea3044c129",
-        "block_time": 1798584613,
-        "approx_btc_value": 100.0,
-        "classification": "large_onchain_transfer_unlabeled",
-        "direction": "unknown",
-        "explorer": "https://mempool.space/tx/ecb933c5047573cbd74460c486fd51c5c343c18c905e0f053bf4e1ea3044c129"
-      }
-    ],
+    "large_transfers": [],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3388767.40000001452",
-    "open_interest_unit": "33887.6740000001452",
-    "open_interest_value_usdt": "1632630191.66980699540204",
-    "latest_funding_rate": "0.0000762692551490",
-    "funding_time": "1798588800000",
+    "open_interest_contracts": "3337368.11000001629",
+    "open_interest_unit": "33373.6811000001629",
+    "open_interest_value_usdt": "1605277398.27811783550629",
+    "latest_funding_rate": "0.0000570323322236",
+    "funding_time": "1798617600000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "111334.3526",
-    "base_volume_24h": "11133435.26",
-    "last_price": "48170",
+    "quote_volume_24h": "106625.3168",
+    "base_volume_24h": "10662531.68",
+    "last_price": "48105.4",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2026-12-29T23:06:37.080745+00:00",
+    "retrieved_at": "2026-12-30T03:38:10.653562+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
