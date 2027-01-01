@@ -1,35 +1,98 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2027-01-01T18:24:42.313737+00:00",
+  "generated_at": "2027-01-01T23:57:16.923171+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 6,
+    "items": [
+      {
+        "title": "What Would XRP Be Worth at Ethereum Peak Market Cap ? ",
+        "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/what-would-xrp-be-worth-at-ethereums-peak-market-cap/",
+        "source": "247wallst.com",
+        "published": "20270101T230000Z",
+        "language": "English"
+      },
+      {
+        "title": "Elon Musk Grok Predicts Dogecoin Price if Bitcoin Hits $100 , 000",
+        "url": "https://www.aol.com/articles/elon-musk-grok-predicts-dogecoin-220208000.html",
+        "source": "aol.com",
+        "published": "20270101T224500Z",
+        "language": "English"
+      },
+      {
+        "title": "Aiken County investigator warns of warrant , jury - duty and cryptocurrency scams",
+        "url": "https://www.wrdw.com/2027/01/01/aiken-county-investigator-warns-warrant-jury-duty-cryptocurrency-scams/",
+        "source": "wrdw.com",
+        "published": "20270101T221500Z",
+        "language": "English"
+      },
+      {
+        "title": "US Seizes $475 Million in Iranian Regime Cryptocurrency Assets to Compensate Terrorism Victims",
+        "url": "https://www.voanews.com/a/persian-voanews-terror-victims-compensation/8242678.html",
+        "source": "voanews.com",
+        "published": "20270101T210000Z",
+        "language": "English"
+      },
+      {
+        "title": "Fed Rate Projections Frame Bitcoin and Ether Outlooks for 2027",
+        "url": "https://econotimes.com/Fed-Rate-Projections-Frame-Bitcoin-and-Ether-Outlooks-for-2027-1791392",
+        "source": "econotimes.com",
+        "published": "20270101T210000Z",
+        "language": "English"
+      },
+      {
+        "title": "Windows 11 User Discovers Hidden Cryptominer That Ran Unnoticed For 817 Days Behind Fake  WindowsService . exe  Processes ; Survived OS Reinstall Too",
+        "url": "https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service/",
+        "source": "wccftech.com",
+        "published": "20270101T193000Z",
+        "language": "English"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
     "network": "Bitcoin",
     "scanned_blocks": 3,
-    "large_transfers": [],
+    "large_transfers": [
+      {
+        "txid": "360cbe2a97e959667457aafb0fb3f0a335ff92aefe0283a9fe216d615acb5606",
+        "block_time": 1798847170,
+        "approx_btc_value": 170.3197,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/360cbe2a97e959667457aafb0fb3f0a335ff92aefe0283a9fe216d615acb5606"
+      },
+      {
+        "txid": "7ff2952a40c65030f8746707955cd48d5bc66c3d4abd5b4d5ae8ffd15680fd28",
+        "block_time": 1798846307,
+        "approx_btc_value": 235.1149,
+        "classification": "large_onchain_transfer_unlabeled",
+        "direction": "unknown",
+        "explorer": "https://mempool.space/tx/7ff2952a40c65030f8746707955cd48d5bc66c3d4abd5b4d5ae8ffd15680fd28"
+      }
+    ],
     "warning": "Large transfers are not proof of whale accumulation, exchange inflow, or selling. Wallet ownership and destination labels are unknown."
   },
   "btc_derivatives_market": {
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3528147.45000001507",
-    "open_interest_unit": "35281.4745000001507",
-    "open_interest_value_usdt": "1730150587.26825739010195",
-    "latest_funding_rate": "0.0000325114565732",
+    "open_interest_contracts": "3365554.07000001533",
+    "open_interest_unit": "33655.5407000001533",
+    "open_interest_value_usdt": "1595572163.49223726778437",
+    "latest_funding_rate": "-0.0000391402571262",
     "funding_time": "1798848000000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "76879.3112",
-    "base_volume_24h": "7687931.12",
-    "last_price": "49038.4",
+    "quote_volume_24h": "106430.3266",
+    "base_volume_24h": "10643032.66",
+    "last_price": "47409.3",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2027-01-01T18:24:56.331120+00:00",
+    "retrieved_at": "2027-01-01T23:57:33.812899+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
