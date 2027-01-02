@@ -1,11 +1,120 @@
 {
   "product": "QUANTEX Free Intelligence Engine",
-  "generated_at": "2027-01-02T05:31:03.009957+00:00",
+  "generated_at": "2027-01-02T13:02:35.852191+00:00",
   "window_hours": 48,
   "disclaimer": "Informational data only; not a trading signal or investment advice.",
   "news_48h": {
-    "status": "unavailable",
-    "error": "HTTP Error 429: Too Many Requests"
+    "status": "connected",
+    "window_hours": 48,
+    "count": 15,
+    "items": [
+      {
+        "title": "Kina propozon ndalimin e prodhimit , shitjes dhe mbajtjes së pajisjeve për minimin e Bitcoin",
+        "url": "https://geekroom.al/entertainment/kina-propozon-ndalimin-e-prodhimit-shitjes-dhe-mbajtjes-se-pajisjeve-per-minimin-e-bitcoin/",
+        "source": "geekroom.al",
+        "published": "20270102T123000Z",
+        "language": "Albanian"
+      },
+      {
+        "title": "Bitcoin için 2026 çok kötü geçti",
+        "url": "https://zamanamerika.com/haberler/ekonomi/bitcoin-icin-2026-cok-kotu-gecti/",
+        "source": "zamanamerika.com",
+        "published": "20270102T121500Z",
+        "language": "Turkish"
+      },
+      {
+        "title": "Bitcoin yatırımcısına çifte darbe ! Orta Doğu gerilimiyle kayıplar derinleşti",
+        "url": "https://ekonomi.haber7.com/ekonomi/haber/3689925-bitcoin-yatirimcisina-cifte-darbe-orta-dogu-gerilimiyle-kayiplar-derinlesti",
+        "source": "ekonomi.haber7.com",
+        "published": "20270102T120000Z",
+        "language": "Turkish"
+      },
+      {
+        "title": "Digitalwährungen im Fokus : Bitcoin & Co . Kursbewegungen am Mittag",
+        "url": "https://www.finanzen.net/nachricht/devisen/bitcoin-ethereum-ripple-co-wie-sich-die-kryptokurse-am-samstagmittag-entwickeln-16141076",
+        "source": "finanzen.net",
+        "published": "20270102T120000Z",
+        "language": "German"
+      },
+      {
+        "title": "Researcher Says Nvidia GPUs May Explain Early Bitcoin Mining",
+        "url": "https://econotimes.com/Researcher-Says-Nvidia-GPUs-May-Explain-Early-Bitcoin-Mining-1791478",
+        "source": "econotimes.com",
+        "published": "20270102T104500Z",
+        "language": "English"
+      },
+      {
+        "title": "FBTC Leads $32 . 34 Million Bitcoin ETF Net Outflow",
+        "url": "https://econotimes.com/FBTC-Leads-32-34-Million-Bitcoin-ETF-Net-Outflow-1791485",
+        "source": "econotimes.com",
+        "published": "20270102T104500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin : Η απειλή της ΑΙ κατά της κρυπτογράφησης και οι προοπτικές για το 2027 – Τι προβλέπουν παράγοντες της αγοράς",
+        "url": "https://www.inewsgr.com/500/Bitcoin-i-apeili-tis-ai-kata-tis-kryptografisis-kai-oi-prooptikes-gia-to-2027--ti-provlepoun-paragontes-tis-agoras.htm",
+        "source": "inewsgr.com",
+        "published": "20270102T101500Z",
+        "language": "Greek"
+      },
+      {
+        "title": "Bitcoin falls below $47 , 000 amid rising geopolitical tensions in Middle East",
+        "url": "https://www.azernews.az/business/270293.html",
+        "source": "azernews.az",
+        "published": "20270102T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin a scăzut la 46 . 500 de dolari pe fondul atacurilor SUA și Israelului asupra Iranului",
+        "url": "https://news.yam.md/ro/story/102901378",
+        "source": "news.yam.md",
+        "published": "20270102T094500Z",
+        "language": "Romanian"
+      },
+      {
+        "title": "Giá dầu tăng mạnh , Bitcoin thủng mốc 47 . 000 sau cuộc tấn công mới nhằm vào Iran",
+        "url": "https://vietbao.vn/gia-dau-tang-manh-bitcoin-thung-moc-47000-sau-cuoc-tan-cong-moi-nham-vao-iran-620691.html",
+        "source": "vietbao.vn",
+        "published": "20270102T090000Z",
+        "language": "Vietnamese"
+      },
+      {
+        "title": "2027最新實測 ！ 幣安註冊必用邀請碼 【 BTC699 】 領取20 % 手續費減免與USDT獎勵 - HorizonSeeker 的部落格",
+        "url": "http://blog.udn.com/HorizonSeeker/193343322",
+        "source": "blog.udn.com",
+        "published": "20270102T090000Z",
+        "language": "Chinese"
+      },
+      {
+        "title": "Giá dầu biến động mạnh , Bitcoin thủng mốc 47 . 000",
+        "url": "https://baotintuc.vn/gia-dau-bien-dong-manh-bitcoin-thung-moc-47000-post1415765.html",
+        "source": "baotintuc.vn",
+        "published": "20270102T080000Z",
+        "language": "Vietnamese"
+      },
+      {
+        "title": "Bitcoin Falls 4 . 01 % to US$47 , 346 as 2027 Opens",
+        "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-january-1-2027/",
+        "source": "riotimesonline.com",
+        "published": "20270102T074500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Address With 0 . 18 BTC Records Activity After 16 . 1 Years",
+        "url": "https://econotimes.com/Bitcoin-Address-With-0-18-BTC-Records-Activity-After-16-1-Years-1791453",
+        "source": "econotimes.com",
+        "published": "20270102T074500Z",
+        "language": "English"
+      },
+      {
+        "title": "Giá dầu biến động mạnh , Bitcoin thủng mốc 47 . 000",
+        "url": "https://baomoi.com/gia-dau-bien-dong-manh-bitcoin-thung-moc-47-000-c56905427.epi",
+        "source": "baomoi.com",
+        "published": "20270102T071500Z",
+        "language": "Vietnamese"
+      }
+    ],
+    "filter": "Crypto-related headline keyword filter"
   },
   "btc_onchain_large_transfers": {
     "status": "connected",
@@ -18,18 +127,18 @@
     "status": "connected",
     "symbol": "BTC-USDT-SWAP",
     "instrument": "BTC-USDT perpetual swap",
-    "open_interest_contracts": "3389528.59000001405",
-    "open_interest_unit": "33895.2859000001405",
-    "open_interest_value_usdt": "1587028128.76685657842075",
-    "latest_funding_rate": "-0.0000157899222347",
-    "funding_time": "1798876800000",
+    "open_interest_contracts": "3451190.16000001736",
+    "open_interest_unit": "34511.9016000001736",
+    "open_interest_value_usdt": "1621855754.98056815817576",
+    "latest_funding_rate": "0.0000141152914003",
+    "funding_time": "1798905600000",
     "price_change_percent_24h": null,
-    "quote_volume_24h": "129310.8596",
-    "base_volume_24h": "12931085.96",
-    "last_price": "46824.9",
+    "quote_volume_24h": "136183.9636",
+    "base_volume_24h": "13618396.36",
+    "last_price": "47000",
     "source": "OKX V5 public market API (fallback)",
     "source_endpoint": "ticker + open-interest + funding-rate",
-    "retrieved_at": "2027-01-02T05:31:23.681165+00:00",
+    "retrieved_at": "2027-01-02T13:02:56.790379+00:00",
     "provider": "OKX",
     "fallback_used": true,
     "provider_errors": [
